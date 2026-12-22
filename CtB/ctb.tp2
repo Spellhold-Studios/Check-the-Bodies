@@ -143,6 +143,12 @@ LANGUAGE ~Chinese (traduccion archenemy and youye)~
      ~%MOD_FOLDER%/Language/Schinese/script.tra~
      ~%MOD_FOLDER%/Language/Schinese/setup.tra~
 
+LANGUAGE ~Polish (by Stars of Mystra (SoM), part of Children of Bhaal (CoB) Clan)~
+     ~Polish~
+     ~%MOD_FOLDER%/Language/Polish/wsetup.tra~
+     ~%MOD_FOLDER%/Language/Polish/script.tra~
+     ~%MOD_FOLDER%/Language/Polish/setup.tra~
+
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 /////                                                  \\\\\
