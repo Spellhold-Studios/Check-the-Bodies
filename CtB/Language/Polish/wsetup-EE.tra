@@ -1,0 +1,2283 @@
+@650006 = ~Ta potężna broń składa się z trzonka o długości od 120 do 150 cm i bardzo ciężkiego ostrza, które może znajdować się z jednej strony trzonka, lub dwóch takich ostrzy, po obu stronach. Jest to nieporęczna broń, ale doświadczony wojownik może nim zadawać straszliwe ciosy. Na olbrzymim ostrzu wyryto krasnoludzkie runy, dzięki czemu broń została silnie umagiczniona.
+
+PARAMETRY:
+
+Specjalne:
+– Odporność na magię: +10%
+– Odporność na ataki sieczne: +10%
+– Odporność na ataki kłute: +10%
+– Odporność na ataki obuchowe: +10%
+– Odporność na broń strzelecką: +10%
+– Rzuty obronne: +2
+
+Obrażenia: 1k10 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Opóźnienie: 9
+Rodzaj biegłości: topór
+Typ broni: 2-ręczna
+
+Waga: 10~
+@650008 = ~Ten miecz oburęczny jest całkiem cenny. Jest to magicznie wzmocniona broń, dodająca +3 do trafienia i obrażeń. Oprócz ostrości i zbalansowania obdarza ona też używającego magicznymi premiami. Każdy, kto dzierży Furcolo w ręku otrzymuje dość znaczną odporność na magię, jest także chroniony przed nieumarłymi. Broń ta jest istotą rozumną i raz na dzień potrafi rzucić na swojego posiadacza Całkowitą niewrażliwość.
+
+PARAMETRY:
+
+Specjalne:
+– Odporność na magię: +35%
+– Ochrona przed nieumarłymi
+
+Właściwości ładunków:
+– Całkowita niewrażliwość, raz dziennie
+
+Obrażenia: 1k10 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Opóźnienie: 10
+Rodzaj biegłości: miecz oburęczny
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 14
+
+Waga: 15~ 
+@650014 = ~Ogórecznik wzmacnia działanie adrenaliny. Podczas żucia jego korzeni, moc rośliny zapewnia osobie premię +2 do trafienia i obrażeń oraz -2 do Klasy Pancerza. W czasie przypływu adrenaliny, trwającego zazwyczaj przez 60 sekund, osobnik żujący ziele jest odporny na zauroczenia, zatrzymanie, strach, labirynt, uwięzienie, oszołomienie oraz uśpienie. Zyskuje również tymczasowo piętnaście punktów życia, co może go potencjalnie zabić, z chwilą gdy przypływ ustąpi. Już po wszystkim, przez pewien czas odczuwa lekkie zmęczenie, otrzymując karę -2 do trafień, obrażeń oraz Klasy Pancerza. 
+
+PARAMETRY: 
+
+Waga: 1~ 
+@650016 = ~Jeżówka to silnie działające ziele. Jako napar, usuwa wszelkie toksyny z organizmu, zarówno te naturalne jak i magiczne w swej naturze. Po zjedzeniu ziela przez osobę zatrutą, natychmiast neutralizuje wszelkie trucizny i przywraca dziesięć punktów życia. 
+
+PARAMETRY: 
+
+Waga: 1~
+@650018 = ~Chaparral łagodzi bóle reumatyczne. Po spożyciu ziela, działa ono jak zaklęcie Swoboda ruchów. Sprawia, że istota staje się całkowicie odporna na wszelkie efekty, zarówno te magiczne, jak i zwykłe, ograniczające ruch czy też działanie. Czas trwania zaklęcia wynosi 10 tur.
+
+PARAMETRY:
+
+Waga: 1~
+@650020 = ~Krwawnik pomaga zatamować krwawienie. Przykładając na ranę okład z rośliny zerwanej w stanie kwitnienia, sprawiamy, iż krew krzepnie, a wszelkie otarcia, skaleczenia, czy przebicia skóry zasklepiają się szybciej. Nie pozwala on jednak na szybszą regenerację ani uzdrowienie, nie chroni też przed podobnymi obrażeniami w przyszłości.
+
+PARAMETRY:
+
+Waga: 1~
+@650022 = ~Nagietek łagodzi skutki oparzeń. Nakładając na skórę grubą papkę ze świeżo zgniecionych owoców nagietka, zmieszanych z niewielką ilością wody, chronimy się od ognia. Jagody te zapewniają tymczasową, godzinną, premię 25% do odporności na ogień.
+
+PARAMETRY:
+
+Waga: 1~
+@650024 = ~Ziele królewskie pomaga przy zapaleniu krtani. Samo zioło, rosnące tylko jesienią w północnej Sembii, jest bardzo rzadkie, lecz mimo to może zapewnić czarującemu niezwykle przydatną zdolność w postaci ugłosowienia, działającego podobnie jak zaklęcie o takiej nazwie, na okres jednego dnia.
+
+PARAMETRY:
+
+Waga: 1~
+@650026 = ~Lucerna jest doskonałym źródłem wielu witamin. Regularne spożywanie ziela dostarcza organizmowi substancje odżywcze, niezbędne do prawidłowego funkcjonowania. Po spożyciu, lucerna zwiększa siłę, kondycję i zręczność o jeden punkt na okres jednego dnia.
+
+PARAMETRY:
+
+Waga: 1~
+@650028 = ~Nawłoć jest wykorzystywana do oczyszczania i leczenia ran. W połączeniu z grzybem i innymi ziołami, uzyskujemy papkę o kremowej konsystencji, przy czym liście i kwiaty ziela powodują zwiększenie liczy punktów życia o 12, lecz nie zapobiegają dalszym obrażeniom.
+
+PARAMETRY:
+
+Waga: 1~
+@650030 = ~Pokrzywa pozytywnie wpływa na zmysł wzroku. Poprzez żucie rośliny, zdolność patrzenia oślepionej ofiary – znajdującej się pod wpływem Ociemniałości bądź Błyszczącego pyłu – może być przywrócona do normalnego stanu.
+
+PARAMETRY:
+
+Waga: 1~
+@650032 = ~Malina wzmacnia serce i pobudza organizm. Zapewnia tymczasową zdolność do wykrzesania z siebie ukrytych pokładów energii. Zjadając jej owoce, można nieznacznie zwiększyć szybkość poruszania się, a także podwoić liczbę ataków.
+
+PARAMETRY:
+
+Waga: 1~
+@650034 = ~Alkohol otrzymywany z ekstraktu dąbrówki ma jedną zasadniczą właściwość: poważnie odurza osobę na 8 godzin.
+
+PARAMETRY:
+
+Waga: 1~
+@650036 = ~Zarówno owoce jałowca, jak i ekstrakty z jego liści, powodują halucynacje u spożywającej je osoby, która odczuwa silne lęki i widzi zagrożenia, które w rzeczywistości mogą nie istnieć.
+
+PARAMETRY:
+
+Waga: 1~
+@650040 = ~Czerwony korzeń brodaczki jest pomocny w problemach układu oddechowego. Stosując to zioło, ułatwiamy oczyszczenie zatok z wszelkich szkodliwych toksyn, gazów i drobin pyłu.
+
+PARAMETRY:
+
+Waga: 1~
+@650042 = ~Ekstrakt chmielu jest skuteczny w leczeniu nerwowości. Premia energetyczna, jaką ziele zapewnia, zmniejsza potrzebę snu u istoty. Jednak jest to tylko tymczasowa zdolność, a jej stosowanie należy konsultować z medykiem bądź zielarzem.
+
+PARAMETRY:
+
+Waga: 1~
+@650044 = ~Gotu kola wzmacnia czujność fizyczną i umysłową. Korzyści dla użytkownika, płynące z tego purpurowo kwitnącego zioła, warte są ceny, którą należy zapłacić za tak rzadki okaz. Właściwe spożycie zioła obniża Klasy Pancerza użytkownika o sześć i dodaje trzy punkty do wszystkich rzutów obronnych. Ponadto, Gotu Kola umożliwia ulepszone poruszanie się i unikanie obrażeń od zwykłych pocisków.
+
+PARAMETRY:
+
+Waga: 1~
+@650046 = ~Podbiał to dość pospolite zioło, spotykane w większości obszarów zielonych Faerûnu. Wytwarza on również bardzo trujące nasiona, poszukiwane przez wielu złodziei i zabójców. Nasiona podbiału mogą powodować utratę dwóch punktów życia wskutek obrażeń od trucizny u każdego, kto je spożyje. Nie mają żadnego smaku, co sprawia, że są często wykorzystywane do zatruwania pożywienia.
+
+PARAMETRY:
+
+Waga: 1~
+@650108 = ~Te strzały zostały obdarzone magią podczas tworzenia. Wyglądają na troszkę prostsze od zwykłych i wydają się niemal żyć własnym życiem, kiedy zostają wystrzelone i zbliżają się do celu z zabójczą celnością.
+
+PARAMETRY:
+
+Obrażenia: 1k6 +3
+TraK0: +3
+Typ obrażeń: pocisk
+Wyrzutnia: łuk
+
+Waga: 0~
+@650110 = ~Te strzały zostały obdarzone magią podczas tworzenia. Wyglądają na troszkę prostsze od zwykłych i wydają się niemal żyć własnym życiem, kiedy zostają wystrzelone i zbliżają się do celu z zabójczą celnością.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +4
+TraK0: +4
+Typ obrażeń: pocisk
+Wyrzutnia: łuk
+
+
+Waga: 0~
+@650112 = ~Lekkie, a mimo to wytrzymałe łuski Niebieskiego Smoka zapewniają doskonałą ochronę przed orężem wykorzystującym elektryczność i przed wszystkimi jej formami.
+
+PARAMETRY:
+
+Specjalne:
+– Odporność na wszystkie błyskawice i ataki elektryczne: +90%
+
+Klasa Pancerza: -1
+
+Wymagania:
+– Siła: 15
+
+Waga: 20~
+@650113 = ~Lekkie, a mimo to wytrzymałe łuski Darammarethy S'oolouny Crommadary Ammanthy Kuleery, znanej jako Aksamitnostopa, zapewniają doskonalszą ochronę przed orężem wykorzystującym elektryczność i przed wszystkimi jej formami niż zwykła Zbroja płytowa niebieskiego smoka.
+
+PARAMETRY:
+
+Specjalne:
+– Odporność na wszystkie błyskawice i ataki elektryczne: 100%
+
+Klasa Pancerza: -2
+
+Wymagania:
+– Siła: 12
+
+Waga: 17~
+@650163 = ~Ta wielka księga podaje szczegóły dogmatu Tempusa, Pana Bitew. Są w niej zapisane prawdy zakonu: „Tempus nie wygrywa wojen – Tempus pomaga wygrać temu, kto na to zasługuje. Wojna jest sprawiedliwa w tym, że ciemięży obydwie strony jednakowo i w każdej walce, śmiertelnik może zostać zabity lub stać się wielkim przywódcą swoich kompanów. Wojny nie powinno się obawiać, ale postrzegać ją jako naturalną siłę, ludzką siłę, burzę, którą cywilizacja tworzy samym swoim istnieniem”. Ta książka zyskuje moc, kiedy jej ustępy są czytane na głos przez kapłana Tempusa i pozwala kapłanowi przywołać wewnętrzną siłę i użyć jej w imię wojny.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Błogosławieństwo, raz dziennie
+
+Waga: 1~
+@650174 = ~Okładka tej ciężkiej książki jest zrobiona z kory, a jej strony z wygładzonych liści. Nie wiadomo, co powstrzymuje ją przed rozpadnięciem, ale nie dostrzegasz żadnych wiązań ani kleju w jej grzbiecie. Jeśli księgę tę trzyma druid dotykając jednocześnie stałego gruntu, z ziemi wyrośnie osłona z kory, która okryje druida, sprawiając, że jego skóra stanie się tak wytrzymała jak zdrzewiała kora ogromnego drzewa.
+
+PARAMETRY:
+
+Specjalne:
+– Umożliwia rzucenie Korowej skóry
+
+Waga: 1~
+@650188 = ~Ta niedorzecznie wielka i ciężka księga – a raczej zbiór części związany razem – stanowi rozległy poradnik „doskonałej sztuki poszukiwania przygód”. Jednymi z jego licznych rozdziałów są:
+– Giermkowie: Lojalni towarzysze czy obskurni ujeżdżacze mułów?
+– Jak wybrać dla siebie odpowiedni ekwipunek
+– 101 zastosowań dla kija
+– Katapulty: Tak, to strzał w dziesiątkę
+– Wyciśnij wszystko ze złodzieja w twojej drużynie
+– Dzisiejsza hubka i krzesiwo: już nie służą tylko do rozpalania pochodni
+– Lochy do wzięcia:
+ – Komnaty słabo strzeżonego złota cuchnącego Piotra
+ – Jaskinie głęboko śpiących potworów
+ – Magazyn rzeczy magicznych arcymaga Wozleya „Biegunki” Niedołęgi
+ – Drewniany bastion starego i upośledzonego Darmosa
+ – Szopa na narzędzia wuja Fralina
+ – ... i wiele więcej!
+– Lochy, których unikaj jak ognia:
+ – Żelazna forteca Krwawego Topora, Pożeracza Dusz
+ – Dominara, dziewięciopoziomowy dom publiczny gwałtownej kastracji Erynii (zakaz zaspokajania... albo besztania)
+ – Krwawa otchłań piekielna miliarda paskudnych śmierci
+ – Sypialnia wuja Fralina
+ – ... i wiele więcej!
+– Twoja latarnia i ty
+– Dwanaście zastosowań dla dwunastu żelaznych kolców
+– 99 sposobów użycia tego małego młotka, który dostarczono z dwunastoma żelaznymi kolcami
+– Spójrz prawdzie w oczy, tak naprawdę jesteś „Neutralny zły”
+– Słodka córka króla: patrz, ale nie dotykaj
+– Nie pchaj łap w tę czarną dziurę
+
+
+... i ponad osiemdziesiąt innych rozdziałów z informacjami obejmującymi wszystkie aspekty poszukiwania przygód, od poszukiwania skarbów do rzucania zaklęć i od bohaterskich historii do tchórzliwego ratowania własnego tyłka.
+
+PARAMETRY:
+
+Specjalne:
+– Punkty doświadczenia: +10 000
+– Znika po użyciu
+
+Waga: 8~
+@650190 = ~Wolumin Czynów Mężnych wypełniony jest wieloma legendami o odwadze, od lirycznych opowieści o szlachetnej rycerskości po mrożące krew w żyłach sprawozdania o desperackim poświęceniu. Strony, a nawet słowa same w sobie, przesiąknięte są magią i kiedy przeczyta się je na głos są natchnieniem dla mówiącego i znajdujących się w pobliżu towarzyszy. Trzykrotnie w ciągu dnia można użyć księgi, do rozproszenia strachu i okucia serc stalą przeciwko dalszej trwodze.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Przełamanie strachu, trzy razy dziennie
+
+Waga: 2~
+@650192 = ~Wolumin Chwalebnej Egzaltacji wypełniony jest inspirującymi i pokrzepiającymi słowami, wszystkie zostały zapisane odręcznie, potrójnie pobłogosławionym złotym atramentem, na kartkach z najdoskonalszego pergaminu. Raz na dzień można odczytać tekst na głos, oczyszczając i chroniąc pojedynczego słuchacza przed efektami strachu, uśpienia, ogłupienia, pozbawienia przytomności, odurzenia, jak również szału bojowego, zamętu i uczucia beznadziejności.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Egzaltacja, raz dziennie
+
+Waga: 2~
+@650194 = ~Mensel z Cormyru i niegdyś lord Immersea, był rzadkiego rodzaju szlachcicem, druhem znanym z życzliwości, szczodrobliwości i wręcz przesadnej uczynności. Dlatego też szanowany i kochany był zarówno przez rodzinę jak i służbę oraz tych, którzy mieszkali na jego ziemiach. Wiele lat po spokojnej śmierci lorda Mensela, odnaleziono pod jego pracownią ukrytą piwnicę. Wewnątrz spadkobiercy znaleźli skrytkę ze skarbami... i obsceniczny grimuar. Choć pochodzenie księgi i tożsamość kogokolwiek związanego z nią, pomijając oczywiście samego lorda Mensela, nadal nie są znane, szkodliwe pogłoski wyrosły jak grzyby po deszczu i nadal się mnożą, choć minął niemal cały wiek. Najgorsze ze skandalicznych stwierdzeń pojawiły się w wypowiedzi jasnowidza z Arabel, pobożnego, młodego mężczyzny, który wyglądał na zmartwionego wyjaśniając jak lord Mensel, ponosząc ogromne koszty, kazał stworzyć dla siebie księgę, po czym zamordował wszystkich którzy o tym wiedzieli. Oskarżenie to okryło hańbą imię i rodzinę Mensela. Niepożądane tomiszcze wylądowało więc w świątynnym piecu, ale ku zdziwieniu licznych świadków, zniknęła w chmurze cuchnących oparów miast ulec spaleniu. Od tego dnia Obsceniczny grimuar pojawiał się w wielu miejscach, zawsze jednak był znajdowany przypadkiem i znikał po paru latach. Ta gruba, czarna, oprawiona w skórę księga wypełniona jest starannymi obrazami, odbitymi ze starannie wyrzeźbionych drewnianych wzorców, z których każdy reprezentuje makabryczną scenę brutalnej perwersji. Nawet przelotne spojrzenie na jej wstrząsające strony wystarcza, by upewnić czytającego, że nie pominięto żadnego zakazanego tematu. Jednak dla bardziej dociekliwych, chcących szczegółowo przestudiować zatrważającą pracę, w iluminacji wokół każdej ryciny, zostały ukryte ciemne runy i instrukcje do rytuałów. Chętni mogą użyć mocy Obscenicznego grimuaru Mensela do przywołania wielobiesa, zobowiązanego służyć czytającemu, po czym księga zniknie.
+
+PARAMETRY:
+
+Specjalne:
+– Użycie księgi powoduje rzucenie czarów Ochrona przed złem i Wielobies
+– Znika po jednokrotnym użyciu lub podjęciu próby jej zniszczenia
+
+Waga: 2~
+@650196 = ~Księga Błagającego to ciężki tom, którego zawile iluminowane, pergaminowe strony zawierają liczne, krótkie modlitwy splecione ze słów mocy i przywołania. Raz dziennie można je przeczytać na głos, otrzymując łaskę poprzez modlitwę do swojego boga o wzmożenie na krótką chwilę mocy. Kiedy to się stanie, siła, kondycja i zręczność czytającego zwiększają się o jeden punkt.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Przywołanie boskiej mocy, raz dziennie
+
+Waga: 2~ 
+@650198 = ~Księga Uświęconej Strofy jest zbiorem hymnów i modlitw lirycznych splecionych ze słów mocy i przywołania, zapisanych krwią ochotnika. Dwa razy na dzień czytający może odśpiewać ustęp na głos, a moc książki sprawi, że jego głos będzie tak doskonały jak rozjarzony kryształ. Na czas trwania hymnu, los będzie sprzyjał sprzymierzeńcom śpiewającego, którzy usłyszeli dźwięk, podczas gdy jego wrogowie będą przeklęci.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Psalm, raz dziennie
+
+Waga: 2~
+@650248 = ~Rękawice te zostały prawdopodobnie stworzone w starożytnym Netherilu by wspierać mistrzów sztuk magicznych. Podania o nich głoszą, że byli zdolni rzucać kolejny czar natychmiast po zakończeniu poprzedniego, jednak szczegóły pozostają zbadane jedynie pobieżnie.
+
+PARAMETRY:
+
+Specjalne:
+– Prędkość rzucania czaru: +2
+
+Waga: 2~
+@650251 = ~Miecz obusieczny jest połączeniem miecza długiego z siłą i efektywnością miecza oburęcznego. Płatnerze zawsze próbowali ulepszać istniejące odmiany oręża, dlatego w czasie prób nad udoskonaleniem miecza długiego wydłużono jego ostrze. To samo zrobiono z rękojeścią, gdyż do właściwego użycia tej broni były niezbędne obie ręce.
+
+PARAMETRY:
+
+Obrażenia: 1k12
+Typ obrażeń: sieczne
+Opóźnienie: 8
+Rodzaj biegłości: miecz oburęczny
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 9
+
+Waga: 12~
+@650252 = ~Miecz obusieczny jest połączeniem miecza długiego z siłą i efektywnością miecza oburęcznego. Płatnerze zawsze próbowali ulepszać istniejące odmiany oręża, dlatego w czasie prób nad udoskonaleniem miecza długiego wydłużono jego ostrze. To samo zrobiono z rękojeścią, gdyż do właściwego użycia tej broni były niezbędne obie ręce.
+
+PARAMETRY:
+
+Specjalne:
+– Podwójne obrażenia przeciwko smokom
+
+Obrażenia: 1k12 +2
+TraK0: +2
+Typ obrażeń: sieczne
+Opóźnienie: 8
+Rodzaj biegłości: miecz oburęczny
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 9
+
+Waga: 12~
+@650256 = ~Kolczuga jest wykonana z przeplatających się metalowych kółeczek. Zawsze nakłada się ją na kubrak z pikowanego materiału; ma to zapobiec bolesnym otarciom i złagodzić siłę ciosów. Magiczne wzmocnienie tej zbroi sprawia, że zapewnia ona dodatkową ochronę.
+
+PARAMETRY:
+
+Klasa Pancerza: 1
+
+Wymagania:
+– Siła: 8
+
+Waga: 10~
+@650260 = ~Płaszcz ochrony +3: „Tarcza Ducha”
+Powiadają, iż w płaszczu tym skupia się duchowa energia chroniąca noszącą go osobę. Nieustannie powracają plotki głoszące, że w szacie tej uwięziony jest wampir, nie można jednak tego udowodnić nie niszcząc przedmiotu.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +3
+– Rzuty obronne: +3
+
+Waga: 3~
+@650262 = ~Ta makabryczna kolekcja ludzkich i półludzkich skalpów zszyta w ciężki materiał nadaje każdemu wojownikowi, złodziejowi czy przedstawicielowi innej klasy naprawdę władczy wygląd. Chociaż ubranie to nie zapewnia żadnych specjalnych premii, osoba nosząca ten płaszcz będzie wydawać się mniej sympatyczna, a jej pojawienie się będzie wywierać niezapomniane wrażenie.
+
+PARAMETRY:
+
+Specjalne:
+– Reputacja: -1 (każde założenie)
+– Charyzma: -1
+
+Wymagania:
+– Siła: 3
+
+Waga: 4~
+@650264 = ~Pierścień jest potężnym i starożytnym artefaktem z bogatą i szczegółową historią. Mędrcy i studenci w całych Krainach spędzili setki godzin na zbieraniu i układaniu dziejów tego przedmiotu, a nawet dziś jeszcze nie wiadomo o nim wszystkiego. Jednakże jedna rzecz jest dobrze znana wielu: pierścień ten pozwala kontrolować smoki.
+Aktywując pierścień noszący może przyzwać sobie do pomocy smoka, a konkretnie określonego przedstawiciela tego gatunku, najprawdopodobniej nie będzie on rodzaju „metalicznego” (czytaj: „złego”). Pierścienia można użyć tylko ograniczoną ilość razy, przy czym nie można sprawdzić ile ładunków pozostało.
+
+PARAMETRY:
+
+Specjalne:
+– Pozwala przyzwać smoka (czerwonego, czarnego, zielonego lub żółtego), który będzie pomagał przyzywającemu~
+@650268 = ~Kryształowa kula jest podstawowym przedmiotem we wróżbiarskiej edukacji magów. Ta kula może być użyta przez każdego, kto wie, jak się nią posługiwać – poprzez koncentrację na kuli i wyobrażenie sobie tego, co się chce ujrzeć. Tak długo jak oglądający, względnie oglądająca, koncentruje się na kuli i obszarze, który chce zobaczyć, będzie mógł lub mogła widzieć wszelkie budynki, ludzi i potwory.
+
+Właściwości ładunków:
+– Dalekowzroczność, dowolną ilość razy dziennie~
+@650272 = ~Chociaż ten egzemplarz wygląda jak całkiem zwyczajny kij, ma w rzeczywistości parę magicznych właściwości. Po pierwsze przy trafieniu zadaje celowi dodatkowe 1k4 punktów obrażeń. Po drugie noszenie w ręku tego kostura powoduje automatyczne rozmycie konturów postaci, co nieco utrudnia przeciwnikom, oraz sojusznikom, patrzenie na dzierżącego. Po trzecie wreszcie przedmiot pozwala swojemu posiadaczowi każdego dnia trzykrotnie stać się niewidzialnym. Kostur ładuje się automatycznie po upływie określonego okresu czasu.
+
+PARAMETRY:
+
+Specjalne:
+– Używający znajduje się pod wpływem Rozmycia
+
+Właściwości ładunków:
+– Niewidzialność, trzy razy dziennie
+
+Obrażenia: 1k6 +1k4
+Typ obrażeń: obuchowe
+Opóźnienie: 4
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 5
+
+Waga: 4~
+@650276 = ~Typowy sztylet do rzucania ma spiczaste, zwykle obusieczne ostrze, w przeciwieństwie do noża, który jest jednosieczny i trochę krótszy niż sztylet. W przeciwieństwie do typowego sztyletu, ten ma mniejszą rękojeść i jest doskonale wyważony. Na każdy z tych sztyletów nałożona została cienka warstwa potężnej magii, która czyni zeń w rękach wyszkolonych zabójców śmiercionośne dla magów narzędzie.
+
+PARAMETRY:
+
+Specjalne:
+– Przy każdym trafieniu rozprasza magiczne osłony celu
+
+Obrażenia: 1k4
+Typ obrażeń: pocisk
+Opóźnienie: 2
+Rodzaj biegłości: sztylet
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 3
+
+Waga: 1~
+@650277 = ~Sztylet ten jest całkiem cenny. Jest to magicznie wzmocniona broń, dodająca +3 do trafienia i obrażeń. Oprócz ostrości i zbalansowania obdarza ona też używającego magicznymi premiami. Każdy, kto dzierży Furcolo w ręku otrzymuje dość znaczną odporność na magię, jest także chroniony przed nieumarłymi. Sztylet ten jest istotą rozumną i raz na dzień potrafi rzucić na swojego posiadacza Całkowitą niewrażliwość.
+
+PARAMETRY:
+
+Specjalne:
+– Odporność na magię: +35%
+– Ochrona przed nieumarłymi
+
+Właściwości ładunków:
+– Całkowita niewrażliwość, raz dziennie
+
+Obrażenia: 1k4 +3
+TraK0: +3
+Typ obrażeń: kłute
+Opóźnienie: 0
+Rodzaj biegłości: sztylet
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 3
+
+Waga: 1~
+@650279 = ~Dzierżący ten sztylet staje się odporny na zwykłą, nieumagicznioną broń dystansową. Oprócz tego dodaje małą premię do trafienia i obrażeń, nie posiada też zwiększonych obostrzeń dla używających.
+
+PARAMETRY:
+
+Specjalne:
+– Ochrona przed pociskami
+
+Obrażenia: 1k4 +1
+TraK0: +1
+Typ obrażeń: kłute
+Opóźnienie: 1
+Rodzaj biegłości: sztylet
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 3
+
+Waga: 1~
+@650285 = ~Większość druidów jest niezdolna do używania ostrej broni, a ten miecz stanowi od tej reguły wyjątek. Ten magiczny miecz nie tylko daje premie do trafienia i obrażeń, lecz także pozwala rzucać zaklęcia ze zwoju kapłana: Szukanie pułapek, Rozproszenie magii i Uzdrowienie, jak gdyby używający był 3-poziomowym druidem.
+
+Ten rozumny miecz jest także obdarzony inteligencją równą 15, jest neutralny dobry, a jego jaźń wynosi 8. Ponadto potrafi się komunikować zarówno we wspólnym, jak i charakterologicznym.
+
+PARAMETRY:
+
+Specjalne:
+– Tańcząca klinga może atakować samodzielnie przez trzy tury, posiadacz również może walczyć mieczem w tym samym czasie
+
+Właściwości ładunków:
+– Szukanie pułapek, raz dziennie
+– Rozproszenie magii, raz dziennie
+– Uzdrowienie, raz dziennie
+
+Obrażenia: 1k8 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Opóźnienie: 3
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 17
+– Mądrość: 16
+
+Waga: 3~
+@650289 = ~Nieznana jest przeszłość tej broni. Dały ci ją trzy napotkane w małym gaju na południe od Wrót Baldura wojowniczki-druidki. Druidki te chciały, by kij ten został naprawiony, udało ci się tego dokonać, a teraz masz go im odnieść do gaju mieszczącego się na północ od Amn. Ten szczególny kij daje swemu posiadaczowi premię do Klasy Pancerza, pozwala używać tej broni z biegłością równą mistrzowi, dodatkowo też zapewnia częściowe odporności na ogień, zimno, kwas, elektryczność i truciznę.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +2
+– Punkty biegłości w kijach: +4
+– Odporność na ogień, zimno, kwas, elektryczność i truciznę: 25%
+
+Obrażenia: 2k8 +5
+TraK0: +5
+Typ obrażeń: obuchowe
+Opóźnienie: 3
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 5
+
+Waga: 7~
+@650290 = ~Nieznana jest przeszłość tej broni. Dały ci ją trzy napotkane w małym gaju na południe od Wrót Baldura wojowniczki-druidki. Druidki te chciały, by kij ten został naprawiony, udało ci się tego dokonać, a one podarowały go tobie, w dodatku potężnie wzmocnionego w porównaniu do stanu początkowego. Ten szczególny kij daje swemu posiadaczowi premię do Klasy Pancerza, pozwala używać tej broni z biegłością równą mistrzowi, dodatkowo też zapewnia częściowe odporności na ogień, zimno, kwas, elektryczność i truciznę.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +4
+– Punkty biegłości w kijach: +5
+– Odporność na ogień, zimno, kwas, elektryczność i truciznę: 50%
+
+Obrażenia: 2k8 +5
+TraK0: +5
+Typ obrażeń: obuchowe
+Opóźnienie: 3
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 5
+
+Waga: 7~
+@650300 = ~Tę potężną broń stworzyli płatnerze starożytnego Myth Drannor. Księżycowych ostrzy używano podczas długiego procesu wybierania władcy wyspy Evermeet. Księżycowe Ostrza same wybierają swego właściciela. Tylko elf może użyć tego ostrza, ktokolwiek inny spróbuje dobyć je z pochwy zostanie straszliwie poparzony, a nawet doszczętnie spalony. To Księżycowe Ostrze modyfikuje klasę pancerza posiadacza, pozwala używać broni z biegłością równą mistrzowi i zapewnia ochronę przed licznymi rodzajami obrażeń: ogniem, zimnem, kwasem, elektrycznością i trucizną.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +2
+– Punkty biegłości w długich mieczach: +4
+– Odporność na ogień, zimno, kwas, elektryczność i truciznę: 25%
+
+Obrażenia: 1k10 +4
+TraK0: +4
+Typ obrażeń: sieczne
+Opóźnienie: 4
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Waga: 3~
+@650304 = ~Ten kamień Ioun świeci ciemnoniebieską barwą, podsuwając na myśl przełamywane fale oceanu. Ten sinoniebieski kamień Ioun obdarza noszącego go zdolnością rozpraszania następujących czarów: Odbity obraz, Niewidzialność, Lustrzane odbicie, Niewykrywalność, Ulepszona niewidzialność, Drzwi z cienia, Zwodniczy sobowtór, Projekcja duplikatu i Mamidło.
+
+PARAMETRY:
+
+Specjalne:
+– Pozwala rzucać Prawdziwe widzenie 
+
+Klasa Pancerza: bez zmian
+
+Waga: 2~
+@650308 = ~Niezwykłe właściwości tego obdarzonego niezwykle potężnymi zaklęciami płaszcza świadczą o tym, że ochrona ciała może przybierać różne formy – między innymi krycie się przed wzrokiem wroga i ucieczkę.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +2
+– Rzuty obronne: +2
+
+Właściwości ładunków:
+– Ulepszone przyśpieszenie ruchów, raz dziennie
+– Ulepszone niewidzialność, raz dziennie
+
+Waga: 3~
+@650310 = ~Legenda głosi, że mag, który stworzył te magiczne buty, uwięził w nich ducha prawdziwej gorgony. Niestety, magiczne właściwości tego obuwia nie zdołały uchronić nieszczęśnika przed zemstą samca gorgony, która została zgładzona.
+
+PARAMETRY:
+
+Specjalne:
+– Właściciel jest odporny na cios w plecy
+
+Właściwości ładunków:
+– Kamienna skóra (dwie skóry za każdym użyciem), dwa razy dziennie~
+@650343 = ~Ta potężna broń składa się z trzonka o długości od 120 do 150 cm i bardzo ciężkiego ostrza. Topór ten może mieć jedno żeleźce z jednej strony trzonka, lub dwa, po obu stronach. Jest to nieporęczna broń, ale doświadczony wojownik może nim zadawać straszliwe ciosy. Krasnoludzkie runy wytrawiły w tym toporze dodatkowe umagicznienie.
+
+PARAMETRY:
+
+Specjalne:
+– Przy każdym trafieniu rzuca na ofiarę Palący wybuch: 2k6 obrażeń od ognia i 25% szans na 2k10 dodatkowych obrażeń od ognia
+
+Obrażenia: 2k12 +5
+TraK0: +5
+Typ obrażeń: sieczne
+Opóźnienie: 9
+Rodzaj biegłości: topór
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 17
+
+Waga: 30~
+@650345 = ~Ta potężna broń składa się z trzonka o długości od 120 do 150 cm i bardzo ciężkiego ostrza. Topór ten może mieć jedno żeleźce z jednej strony trzonka, lub dwa, po obu stronach. Jest to nieporęczna broń, ale doświadczony wojownik może nim zadawać straszliwe ciosy. Krasnoludzkie runy wytrawiły w tym toporze dodatkowe umagicznienie.
+
+PARAMETRY:
+
+Specjalne:
+– Przy każdym trafieniu rzuca na ofiarę Palący wybuch: 1k6 obrażeń od ognia i 10% szans na 1k10 dodatkowych obrażeń od ognia
+
+Obrażenia: 2k12 +4
+TraK0: +4
+Typ obrażeń: sieczne
+Opóźnienie: 9
+Rodzaj biegłości: topór
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 16
+
+Waga: 25~
+@650354 = ~Miecz ten jest całkiem cenny. Jest to magicznie wzmocniona broń, dodająca +3 do trafienia i obrażeń. Oprócz ostrości i zbalansowania obdarza ona też używającego magicznymi premiami. Każdy, kto dzierży Furcolo w ręku otrzymuje dość znaczną odporność na magię, jest także chroniony przed nieumarłymi. Miecz ten jest istotą rozumną i raz na dzień potrafi rzucić na swojego posiadacza Całkowitą niewrażliwość.
+
+PARAMETRY:
+
+Specjalne:
+– Odporność na magię: +35%
+– Ochrona przed nieumarłymi
+
+Właściwości ładunków:
+– Całkowita niewrażliwość, raz dziennie
+
+Obrażenia: 1k10 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Opóźnienie: 5
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 6
+
+Waga: 4~
+@650362 = ~Te lekkie, złote medaliony na srebrnych łańcuchach były noszone pod ubiorami arcymagów. Każdy z nich został opatrzony herbem odpowiedniego miasta, skutkiem czego lud sądzi, że nie stanowi on nic więcej niż symbol statusu, podczas gdy działa jak amulet zapobiegający wykryciu i lokalizacji. Pozwala noszącemu go na bezbłędną teleportację do każdego miejsca w Athkatli po wypowiedzeniu komendy. Poszczególni arcymagowie zaklinają w nich dodatkowe inkantacje, by dostosować je do swoich gustów, albo i paranoi, takie jak ściągany uchwyt, który mógł być odrzucony na bok dokładnie na chwilę przed wyteleportowaniem się maga, co uaktywniało się jak Opóźniona kula ognista. Ten szczególny amulet nie będzie działać w takich miejscach, jak Podmrok, Brynnlaw czy inne lokacje jak wyspy bądź inne sfery.
+
+PARAMETRY:
+
+Specjalne:
+– Uniemożliwia magiczne wykrywanie, takie jak Wykrycie niewidzialności czy magiczne poszukiwania
+– Pozwala noszącemu teleportować się do jakiegokolwiek obszaru w Athkatli~
+@650364 = ~Ten zakończony wielkim kawałkiem bursztynu, spiralny kij ze srebrnymi inkrustacjami pozwala raz dziennie rzucić Czarodziejskie oko, Leczenie chorób i Prawdziwe widzenie.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Czarodziejskie oko, raz dziennie
+– Leczenie chorób, raz dziennie
+– Prawdziwe widzenie, raz dziennie
+
+Obrażenia: 1k6 +1
+Typ obrażeń: obuchowe
+Opóźnienie: 4
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 5
+
+Waga: 4~
+@650366 = ~Kilka spośród tych naszyjników magicznie wzmocnionego i zachowanego lodu zostało stworzonych przez na wpół oszalałego maga, który podróżował pomiędzy plemionami Ulutian, osiadłymi na Wielkim Lodowcu. Dwa spośród lodowych kryształów rozmiaru żołędzia są matowe, cztery zaś przezroczyste. Noszący może oderwać klejnot i rzucić nim na odległość do 24 metrów, zanim roztopi się w jego dłoni po 1 turze. Kiedy kryształ osiągnie cel, eksploduje Lodową nawałnicą. By móc użyć go prawidłowo, noszący musi być wyszkolony w procach i mieć wolną przegródkę na pociski.
+
+PARAMETRY:
+
+Specjalne:
+– Zawiera sześć kryształów lodu~
+@650369 = ~Ten przedmiot stworzono w Netherilu. Nowe Berła grzmotu miały po 50 ładunków, jednakże większość z nich liczy sobie setki lat i przeważnie, w chwili odnalezienia, pozostaje tylko kilka ładunków.
+Berło grzmotu nie wymaga identyfikacji i posiada następujące moce:
+– Każdy, kto trzyma to berło jest odporny na ogień i błyskawice
+– Trzymający berło nie może zostać pozbawiony przytomności ani odrzucony przez żadną falę uderzeniową. Używając go, otrzymuje połowę obrażeń od przedmiotów wykorzystujących siłę podmuchu, takich jak Róg grzmotu, wybuch prochu czy inna Różdżka grzmotu (1/4 obrażeń przy udanym rzucie obronnym)
+– Ogłuszenie: trzymający berło może ogłuszyć cel przy ataku. Chroni przed tym skuteczny rzut przeciwko różdżkom, w przeciwnym jednak razie cel zostaje ogłuszony na 1k4 rund (skorzystanie z tej funkcji każdorazowo kosztuje jeden ładunek)
+– Fala uderzeniowa: trzymający berło może powalić przeciwników bezdźwięczną falą energii w postaci stożka o długości 10 m. Zadaje ona 2k6 punktów obrażeń, a dodatkowo cel musi wykonać rzut obronny przeciwko różdżkom albo straci przytomność (skorzystanie z tej funkcji każdorazowo kosztuje dwa ładunki)
+– Uderzenie Mocy: trzymający berło może nim bezpośrednio zaatakować cel. Udany atak wręcz zadaje 10k6 punktów obrażeń, połowę przy udanym rzucie obronnym przeciwko różdżkom (skorzystanie z tej funkcji każdorazowo kosztuje cztery ładunki)
+
+PARAMETRY:
+
+Specjalne:
+– Odporność na ogień, magiczny ogień i elektryczność: 100%
+– Ochrona przed Uderzeniem skrzydeł
+– Pozwala rzucać Falę uderzeniową
+– Pozwala rzucać Uderzenie Mocy
+
+Rodzaj biegłości: maczuga
+
+Waga: 6~
+@650380 = ~Nieznane jest pochodzenie tej tarczy, jednak dobrze połączone materiały i umagicznienie czynią ją jeszcze bardziej efektywną formą obrony.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza przeciwko broni strzeleckiej: +2
+
+Klasa Pancerza: +4
+
+Wymagania:
+– Siła: 10
+
+Waga: 10~
+@650387 = ~Amulet ten stanowi dzieło elfów i jest naturalnym uzupełnieniem elfiego stanu zadumy, pozwalającego im być odpornym na uśpienie. Zaduma zachodzi u elfów zazwyczaj w czasie dnia, podobnie do snu u ludzi czy innych zwierząt, chociaż elfia zaduma jest bardziej wspólnotowym stanem, podczas którego medytują przez kilka godzin, regenerując i ciało i duszę, ale będąc całkowicie świadomymi otoczenia i wydarzeń, które dzieją się wokół nich.
+Ten amulet, kiedy zostanie założony przez jakiegokolwiek elfa, czy też inną istotę, może wstrzymać efekty zmęczenia i magiczne środki zmieniania stanu umysłu, do których zaliczyć można zauroczenie czy kontrolowanie umysłu. Amulet jednakże nie przywróci żadnych rzuconych zaklęć, które muszą być zapamiętane normalnie, podczas snu. Również rany muszą być leczone normalnym snem, bowiem zaduma zapewnia tylko minimalną regenerację ciała.
+
+PARAMETRY:
+
+Specjalne: 
+– Ochrona przed nieprzytomnością
+– Ochrona przed zauroczeniem
+– Powstrzymuje zmęczenie
+– Regeneracja punktów życia: 1/5 tur~
+@650389 = ~Tę potężną broń stworzyli płatnerze starożytnego Myth Drannor. Księżycowych ostrzy używano podczas długiego procesu wybierania władcy wyspy Evermeet. To Księżycowe ostrze posiada <CHARNAME>, stanowi ono dar elfich starców i akceptuje swego aktualnego posiadacza. Tylko wybrany przez Księżycowe ostrze może użyć tej broni, ktokolwiek inny spróbuje dobyć je z pochwy zostanie straszliwie poparzony, a nawet doszczętnie spalony. To Księżycowe Ostrze modyfikuje klasę pancerza posiadacza, pozwala używać broni z biegłością równą mistrzowi i zapewnia ochronę przed licznymi rodzajami obrażeń: ogniem, zimnem, kwasem, elektrycznością i trucizną.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +4
+– Punkty biegłości w długich mieczach: +5
+– Odporność na ogień, zimno, kwas, elektryczność i truciznę: 50%
+
+Obrażenia: 2k8 +5
+TraK0: +5
+Typ obrażeń: sieczne
+Opóźnienie: 3
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Waga: 3~
+@650390 = ~Tę potężną broń stworzyli płatnerze starożytnego Myth Drannor. Księżycowych ostrzy używano podczas długiego procesu wybierania władcy wyspy Evermeet. To Księżycowe ostrze posiada <PLAYER2>, stanowi ono dar elfich starców i akceptuje swego aktualnego posiadacza. Tylko wybrany przez Księżycowe ostrze może użyć tej broni, ktokolwiek inny spróbuje dobyć je z pochwy zostanie straszliwie poparzony, a nawet doszczętnie spalony. To Księżycowe Ostrze modyfikuje klasę pancerza posiadacza, pozwala używać broni z biegłością równą mistrzowi i zapewnia ochronę przed licznymi rodzajami obrażeń: ogniem, zimnem, kwasem, elektrycznością i trucizną.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +4
+– Punkty biegłości w długich mieczach: +5
+– Odporność na ogień, zimno, kwas, elektryczność i truciznę: 50%
+
+Obrażenia: 2k8 +5
+TraK0: +5
+Typ obrażeń: sieczne
+Opóźnienie: 3
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Waga: 3~
+@650391 = ~Tę potężną broń stworzyli płatnerze starożytnego Myth Drannor. Księżycowych ostrzy używano podczas długiego procesu wybierania władcy wyspy Evermeet. To Księżycowe ostrze posiada <PLAYER3>, stanowi ono dar elfich starców i akceptuje swego aktualnego posiadacza. Tylko wybrany przez Księżycowe ostrze może użyć tej broni, ktokolwiek inny spróbuje dobyć je z pochwy zostanie straszliwie poparzony, a nawet doszczętnie spalony. To Księżycowe Ostrze modyfikuje klasę pancerza posiadacza, pozwala używać broni z biegłością równą mistrzowi i zapewnia ochronę przed licznymi rodzajami obrażeń: ogniem, zimnem, kwasem, elektrycznością i trucizną.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +4
+– Punkty biegłości w długich mieczach: +5
+– Odporność na ogień, zimno, kwas, elektryczność i truciznę: 50%
+
+Obrażenia: 2k8 +5
+TraK0: +5
+Typ obrażeń: sieczne
+Opóźnienie: 3
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Waga: 3~
+@650392 = ~Tę potężną broń stworzyli płatnerze starożytnego Myth Drannor. Księżycowych ostrzy używano podczas długiego procesu wybierania władcy wyspy Evermeet. To Księżycowe ostrze posiada <PLAYER4>, stanowi ono dar elfich starców i akceptuje swego aktualnego posiadacza. Tylko wybrany przez Księżycowe ostrze może użyć tej broni, ktokolwiek inny spróbuje dobyć je z pochwy zostanie straszliwie poparzony, a nawet doszczętnie spalony. To Księżycowe Ostrze modyfikuje klasę pancerza posiadacza, pozwala używać broni z biegłością równą mistrzowi i zapewnia ochronę przed licznymi rodzajami obrażeń: ogniem, zimnem, kwasem, elektrycznością i trucizną.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +4
+– Punkty biegłości w długich mieczach: +5
+– Odporność na ogień, zimno, kwas, elektryczność i truciznę: 50%
+
+Obrażenia: 2k8 +5
+TraK0: +5
+Typ obrażeń: sieczne
+Opóźnienie: 3
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Waga: 3~
+@650393 = ~Tę potężną broń stworzyli płatnerze starożytnego Myth Drannor. Księżycowych ostrzy używano podczas długiego procesu wybierania władcy wyspy Evermeet. To Księżycowe ostrze posiada <PLAYER5>, stanowi ono dar elfich starców i akceptuje swego aktualnego posiadacza. Tylko wybrany przez Księżycowe ostrze może użyć tej broni, ktokolwiek inny spróbuje dobyć je z pochwy zostanie straszliwie poparzony, a nawet doszczętnie spalony. To Księżycowe Ostrze modyfikuje klasę pancerza posiadacza, pozwala używać broni z biegłością równą mistrzowi i zapewnia ochronę przed licznymi rodzajami obrażeń: ogniem, zimnem, kwasem, elektrycznością i trucizną.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +4
+– Punkty biegłości w długich mieczach: +5
+– Odporność na ogień, zimno, kwas, elektryczność i truciznę: 50%
+
+Obrażenia: 2k8 +5
+TraK0: +5
+Typ obrażeń: sieczne
+Opóźnienie: 3
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Waga: 3~
+@650394 = ~Tę potężną broń stworzyli płatnerze starożytnego Myth Drannor. Księżycowych ostrzy używano podczas długiego procesu wybierania władcy wyspy Evermeet. To Księżycowe ostrze posiada <PLAYER6>, stanowi ono dar elfich starców i akceptuje swego aktualnego posiadacza. Tylko wybrany przez Księżycowe ostrze może użyć tej broni, ktokolwiek inny spróbuje dobyć je z pochwy zostanie straszliwie poparzony, a nawet doszczętnie spalony. To Księżycowe Ostrze modyfikuje klasę pancerza posiadacza, pozwala używać broni z biegłością równą mistrzowi i zapewnia ochronę przed licznymi rodzajami obrażeń: ogniem, zimnem, kwasem, elektrycznością i trucizną.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +4
+– Punkty biegłości w długich mieczach: +5
+– Odporność na ogień, zimno, kwas, elektryczność i truciznę: 50%
+
+Obrażenia: 2k8 +5
+TraK0: +5
+Typ obrażeń: sieczne
+Opóźnienie: 3
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Waga: 3~
+@650395 = ~Morgensztern ten jest całkiem cenny. Jest to magicznie wzmocniona broń, dodająca +3 do trafienia i obrażeń. Oprócz ostrości i zbalansowania obdarza ona też używającego magicznymi premiami. Każdy, kto dzierży Furcolo w ręku otrzymuje dość znaczną odporność na magię, jest także chroniony przed nieumarłymi. Morgensztern ten jest istotą rozumną i raz na dzień potrafi rzucić na swojego posiadacza Całkowitą niewrażliwość.
+
+PARAMETRY:
+
+Specjalne:
+– Odporność na magię: +35%
+– Ochrona przed nieumarłymi
+
+Właściwości ładunków:
+– Całkowita niewrażliwość, raz dziennie
+
+Obrażenia: 2k4 +3
+TraK0: +3
+Typ obrażeń: obuchowe
+Opóźnienie: 4
+Rodzaj biegłości: cep bojowy/morgensztern
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 11
+
+Waga: 8~
+@7650396 = ~Strzały lekkie, jest sama nazwa wskazuje, służą do strzelania na daleki dystans. Często wykorzystuje się je do polowań. Większość z nich jest wykonana z jesionu lub brzozy i mierzy od 75 do 100 cm.
+
+PARAMETRY:
+
+Obrażenia: 1k6
+TraK0: +1
+Typ obrażeń: pocisk
+Wyrzutnia: łuk
+
+Waga: 0~
+@7650397 = ~Bełty to amunicja wystrzeliwana przez kusze, niezależnie od wielkości broni.
+
+PARAMETRY:
+
+Obrażenia: 1k8
+TraK0: +1
+Typ obrażeń: pocisk
+Wyrzutnia: kusza
+
+Waga: 0~
+@7650398 = ~Najpowszechniej używany rodzaj topora bojowego składa się ze styliska o długości metra do półtora z osadzonym szerokim, półokrągłym ostrzem, często zaopatrzonym również w szpice, skierowane do tyłu i ku górze.
+
+PARAMETRY:
+
+Obrażenia: 1k8
+TraK0: +1
+Typ obrażeń: sieczne
+Opóźnienie: 7
+Rodzaj biegłości: topór
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 10
+
+Waga: 7~
+@7650399 = ~Łuki refleksyjne to łuki krótkie lub długie, których drzewce wykonano z kilku rodzajów drewna. Dzięki temu są bardziej sprężyste i mają większy zasięg. Wynaleziono je po długich łukach.
+
+PARAMETRY:
+
+Obrażenia: +1
+TraK0: +2
+Opóźnienie: 7
+Rodzaj biegłości: długi łuk
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 18
+
+Waga: 10~
+@7650400 = ~Długi łuk jest podobny do krótkiego, choć o wiele od niego dłuższy. Mierzy, w zależności od wzrostu łucznika, od 1,8 do znacznie powyżej 2 metrów. Broń ta ma większy zasięg, dlatego pozwala na oddawanie znacznie celniejszych strzałów.
+
+PARAMETRY:
+
+TraK0: +2
+Opóźnienie: 7
+Rodzaj biegłości: długi łuk
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 6
+
+Waga: 3~
+@7650401 = ~Łuki krótkie zostały wprowadzone jako pierwsze, choć na początku nie były tak nazywane. Kategoria ta obejmuje wszystkie rodzaje tej broni, które nie są łukami długimi. Ich drzewce mają zazwyczaj około 1,5 metra długości. W ciągu lat próbowano zwiększyć zasięg łuków. Osiągano to na dwa sposoby: zwiększając ich długość lub czyniąc bardziej sprężystymi. Łuki należące do pierwszej kategorii nazwano łukami długimi.
+
+PARAMETRY:
+
+TraK0: +1
+Opóźnienie: 6
+Rodzaj biegłości: krótki łuk
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 3
+
+Waga: 2~
+@650403 = ~Drakkas Ranul był samotnym, a przy tym bardzo przewrażliwionym księżycowym elfem. W młodym wieku został porwany przez grupę drowów, a następnie przygotowywany do występów na arenie gladiatorów. Początkowo toczył walki z innymi ofiarami uprowadzeń, jednak z czasem wszyscy jego towarzysze niedoli zmarli z powodu poniesionych ran i fatalnego traktowania. Wtedy zmuszany był do walki z potworami wybieranymi przez drowy. Drakkas nie poddawał się, chciał przetrwać, a przy życiu utrzymywała go coraz większa nienawiść do prześladowców oraz nadzieja na ucieczkę i zemstę.
+
+Wreszcie, pewnego dnia spełniło się jego marzenie. Udało mu się wykraść strażnikowi klucz do celi i po cichu wymknąć się do okrutnego Podmroku. Zdobył po drodze parę sejmitarów, które bardzo przydały mu się w czasie wędrówki po krętych ścieżkach Podmroku. Gdy tylko wydostał się na powierzchnię, natychmiast ruszył na poszukiwanie pozostałych księżycowych elfów.
+
+Niestety, gdy odnalazł swoich krewnych, ci nie chcieli mieć z nim nic wspólnego, przerażeni potwornymi bliznami Drakkasa wyniesionymi z wielu walk. Rozżalony i odrzucony elf postawił sobie za cel życia dokonanie jak najbardziej dotkliwej zemsty na swoich porywaczach. Rozpoczął więc naukę czarnej magii i intensywniej szkolił się we władaniu różnymi rodzajami broni. Kiedy uznał, że jest już gotowy, podjął się pracy jako najemny żołnierz, przeznaczając zarobione pieniądze na zakup potrzebnego ekwipunku. Na jednej rzeczy zależało mu najbardziej: kolczudze tak lekkiej, że nie przeszkadzałaby w rzucaniu zaklęć. W końcu, szczęście się do niego uśmiechnęło, gdy spotkał krasnoludzkiego płatnerza, który był w stanie sprostać jego wymaganiom. Wkrótce zbroja była gotowa i Drakkas mógł rozpocząć swoją zemstę.
+
+Nie pokazał się więcej na oczy ludziom, którzy go znali i wynajmowali jako najemnika. Odkąd wszedł do Podmroku, słuch o nim zaginął. Jednakże, jego niezwykła zbroja w jakiś sposób wydostała się na powierzchnię. Nikt nie wie, jak do tego doszło, choć niektórzy twierdzą, że powrót kolczugi Drakkasa z Podmroku był subtelną wiadomością od drowów. Wiadomością, którą każdy może interpretować na swój sposób.
+
+PARAMETRY:
+
+Specjalne:
+– Pozwala na rzucanie czarów kosztem odczuwania niewielkiego dyskomfortu
+– Pozwala na korzystanie z umiejętności złodziejskich
+– Jeden dodatkowy atak na rundę
+– TraK0: +3
+
+Klasa Pancerza: 2
+
+Wymagania:
+– Siła: 8
+
+Waga: 30~
+@7650404 = ~Większość maczug to po prostu kawałki twardego drewna, od strony uchwytu węższe, zaś po przeciwnej szersze. Ta prosta broń była używana od czasów, gdy człowiek zaczął stosować narzędzia. Każdy może znaleźć gdzieś mocny kawałek drewna i zacząć nim machać, stąd też popularność i powszechność maczug.
+
+PARAMETRY:
+
+Obrażenia: 1k6
+TraK0: +1
+Typ obrażeń: obuchowe
+Opóźnienie: 4
+Rodzaj biegłości: maczuga
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 5
+
+Waga: 3~
+@7650405 = ~Typowe sztylety posiadają ostro zakończone, dwusieczne ostrza, w odróżnieniu od zwykłych noży, które są jednosieczne i nieco krótsze.
+
+PARAMETRY:
+
+Obrażenia: 1k4
+TraK0: +1
+Typ obrażeń: kłute
+Opóźnienie: 2
+Rodzaj biegłości: sztylet
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 3
+
+Waga: 1~
+@7650406 = ~Strzałka to mały, łatwy do ukrycia pocisk, który służy do rzucania, a nie wystrzeliwania z łuku, kuszy czy procy.
+
+PARAMETRY:
+
+Obrażenia: 1k3
+TraK0: +1
+Typ obrażeń: pocisk
+Opóźnienie: 2
+Rodzaj biegłości: strzałka
+Typ broni: 1-ręczna
+
+Waga: 0~
+@650408 = ~Typowe sztylety posiadają ostro zakończone, dwusieczne ostrza, w odróżnieniu od zwykłych noży, które są jednosieczne i nieco krótsze.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Rozmycie, dwa razy dziennie
+
+Obrażenia: 1k4 +4
+TraK0: +4
+Typ obrażeń: kłute
+Opóźnienie: 2
+Rodzaj biegłości: sztylet
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 3
+
+Waga: 1~
+@7650409 = ~Cep bojowy składa się z solidnego drzewca, służącego za uchwyt, do którego przymocowany jest bądź gruby metalowy pręt, bądź nabijany ostrymi kawałkami metalu lub kamieni drąg, lub też żelazna kula ze szpikulcami. Te dwa elementy łączono zwykle krótkim łańcuchem lub mocnymi rzemieniami. Broń ta wywodzi się od cepów używanych do młócenia zboża.
+
+PARAMETRY:
+
+Obrażenia: 1k6 +1
+TraK0: +1
+Typ obrażeń: obuchowe
+Opóźnienie: 7
+Rodzaj biegłości: cep bojowy/morgensztern
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 13
+
+Waga: 15~
+@7650410 = ~Ta potężna broń składa się z trzonka o długości od 120 do 150 cm i bardzo ciężkiego ostrza. Topór ten może mieć jedno żeleźce z jednej strony trzonka, lub dwa, po obu stronach. Jest to nieporęczna broń, ale doświadczony wojownik może nim zadawać straszliwe ciosy.
+
+PARAMETRY:
+
+Obrażenia: 1k12
+TraK0: +1
+Typ obrażeń: sieczne
+Opóźnienie: 9
+Rodzaj biegłości: topór
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 10
+
+Waga: 5~
+@650413 = ~Ta potężna broń składa się z trzonka o długości od 120 do 150 cm i bardzo ciężkiego ostrza. Topór ten może mieć jedno żeleźce z jednej strony trzonka, lub dwa, po obu stronach. Jest to nieporęczna broń, ale doświadczony wojownik może nim zadawać straszliwe ciosy. Krasnoludzkie runy wytrawiły w tym toporze dodatkowe umagicznienie.
+
+PARAMETRY:
+
+Specjalne:
+– Każda trafiona istota musi wykonać rzut obronny przeciw czarom albo znajdzie się pod wpływem czaru Ociemniałość
+– +2k6 obrażeń przeciwko istotom o charakterze dobrym
+
+Obrażenia: 1k12 +5
+TraK0: +5
+Typ obrażeń: sieczne
+Rodzaj biegłości: topór
+Typ broni: 2-ręczna
+
+Waga: 20~
+@7650414 = ~Halabarda to jeden z najczęściej używanych rodzajów broni drzewcowej, zakończony zakrzywionym ostrzem w kształcie topora na końcu 1,5 do 2,5 metrowego drzewca. Na przedłużeniu drzewca znajduje się długi szpic przypominający włócznię lub pikę. Po drugiej stronie ostrza znajduje się hak do przebijania zbroi i ściągania konnych z siodła. Można powiedzieć, że halabarda to skrzyżowanie włóczni z toporem.
+
+PARAMETRY:
+
+Obrażenia: 1k10
+TraK0: +1
+Typ obrażeń: kłute
+Opóźnienie: 9
+Rodzaj biegłości: halabarda
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 13
+
+Waga: 15~
+@7650415 = ~Konni rycerze nie mogą efektywnie używać długich broni drzewcowych, co sprawiło, że wiele rodzajów broni zostało zaopatrzonych w krótsze drzewce, aby mogły być używane jednoręcznie. Wekiery i cepy bojowe są dwoma tego typu rodzajami broni drzewcowych – młot bojowy kolejnym. Cały jest wykonany ze stali, z dyskami, chroniącymi i wzmacniającymi uchwyt. Dyski te są małe i metalowe, często układane w dekoracyjne kształty. Drzewce ma około 60 cm długości.
+
+PARAMETRY:
+
+Obrażenia: 1k4 +1
+TraK0: +1
+Typ obrażeń: obuchowe
+Opóźnienie: 4
+Rodzaj biegłości: młot bojowy
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 9
+
+Waga: 6~
+@7650416 = ~Najpowszechniej używany rodzaj topora bojowego składa się ze styliska o długości metra do półtora z osadzonym szerokim, półokrągłym ostrzem, często zaopatrzonym również w szpice, skierowane do tyłu i ku górze.
+
+PARAMETRY:
+
+Obrażenia: 1k6
+TraK0: +1
+Typ obrażeń: sieczne
+Opóźnienie: 7
+Rodzaj biegłości: topór
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 10
+
+Waga: 7~
+@650418 = ~Tak jak inne halabardy broń ta ma toporowaty trzonek, zatknięty na drzewcu o długości około 2 metrów. W przeciwieństwie do nich została obdarzona kilkoma magicznymi właściwościami, które czynią ją bardziej efektywną w walce. Jej ostrze tnie ciało jak brzytwa, a zakończony kolcem trzonek przechodzi przez pancerze jak przez masło.
+
+PARAMETRY:
+
+Specjalne:
+– Przeklęta: 2k6 dodatkowych obrażeń przeciw istotom o charakterze dobrym
+– Chaotyczna: 2k6 dodatkowych obrażeń przeciw istotom o praworządnym charakterze
+– Nieszczęsna: +2 do TraK0 i 2k6 +2 dodatkowych obrażeń przeciw elfom
+– Wampiryczna: Każda trafiona istota musi wykonać rzut obronny przeciw czarom z modyfikatorem -2 albo utraci na rzecz dzierżącego 1k4 punktów życia
+
+Obrażenia: 1k10
+Typ obrażeń: kłute
+Rodzaj biegłości: halabarda
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 13
+
+Waga: 14~
+@650420 = ~Starożytne podania krasnoludów opowiadają o czasach, gdy najszlachetniejszym metalem nie była krasnoludzka stal, ani żelazo z meteorytów, nie mitryl wreszcie, a dykhast – stop tak silny, że krawędzi ostrza nie mogły stępić znój, ni walka i z powierzchnią tak doskonałą i błyszczącą, że mógłby na niej być spostrzeżony odlot smoka. Najstarsze z krasnoludów z rozrzewnieniem i ze łzami w oczach mówią o dykhastowych ostrzach, z rozdrażnieniem spluwają na wzmiankę o „rozmaitych słabych i bezwartościowych” metalach, z których obecnie kształtowane są bronie i zbroje.
+
+Są jednakże wieści ze starożytnej i tajnej świątyni Chogoh Kyn zwanej, że to tam, jak opowieści podają, wciąż ostrza z dykhastu wykuwają w sposób z dni dawno przeszłych. Cena może zdać się wysoką, lecz dla prawdziwego konesera nic nie może się równać z chwałą, doskonałością, pełnią radości... dykhastu.
+
+PARAMETRY:
+
+Specjalne:
+– 5% szans na oślepienie celu (rzut obronny przeciw śmierci z modyfikatorem -5 neguje)
+
+Obrażenia: 1k8 +6
+TraK0: +3
+Typ obrażeń: sieczne
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna~
+@7650421 = ~Wekiera jest w prostej linii spadkobierczynią zwykłej maczugi. Jest to po prostu drewniany trzonek, na którym została osadzona kamienna lub metalowa głowica, uzbrojona w kolce, ćwieki lub inne ostre zakończenia.
+
+PARAMETRY:
+
+Obrażenia: 1k6 +1
+TraK0: +1
+Typ obrażeń: obuchowe
+Opóźnienie: 7
+Rodzaj biegłości: wekiera
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 10
+
+Waga: 8~
+@7650422 = ~Morgensztern to drewniany trzonek, zakończony metalowym okuciem z licznymi szpiczastymi ćwiekami. Broń ta ma około 1,20 do 1,30 metra długości. Różne jej rodzaje posiadają kulistą, owalną lub cylindryczną głowicę. Bez względu jednak na rodzaj, większość morgenszternów jest zakończona długim szpikulcem, przeznaczonym do kłucia. 
+
+PARAMETRY:
+
+Obrażenia: 2k4
+TraK0: +1
+Typ obrażeń: obuchowe
+Opóźnienie: 7
+Rodzaj biegłości: cep bojowy/morgensztern
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 11
+
+Waga: 12~
+@650424 = ~Łuki krótkie zostały wprowadzone jako pierwsze, choć na początku nie były tak nazywane. Kategoria ta obejmuje wszystkie rodzaje tej broni, które nie są łukami długimi. Ich drzewce mają zazwyczaj około 1,5 metra długości. W ciągu lat próbowano zwiększyć zasięg łuków. Osiągano to na dwa sposoby: zwiększając ich długość lub czyniąc bardziej sprężystymi. Łuki należące do pierwszej kategorii nazwano łukami długimi.
+
+PARAMETRY:
+
+Specjalne:
+– Maksymalne punkty życia: +15
+– Klasa Pancerza +1
+
+Obrażenia: +1
+TraK0: +1
+Rodzaj biegłości: krótki łuk
+Typ broni: 2-ręczna
+
+Waga: 2~
+@7650425 = ~Długie, zakrzywione, jednosieczne ostrze jest charakterystyczne zarówno dla szabli, jak i sejmitara, mimo iż pochodzą z różnych części Faerûnu. Podczas gdy, ze względu na swą wszechstronność, szabla była przeznaczona głównie dla jeźdźców, sejmitar jest bardziej związany z tradycjami wschodu. „Szamszir”, jak pierwotnie została nazwana ta broń, jest dłuższy, jego ostrze jest bardziej zakrzywione i zakończone wydłużonym, ostrym szpicem. W efekcie jest ona nieco wolniejsza, jednak bardziej skuteczna i zabójcza w walce.
+
+PARAMETRY:
+
+Obrażenia: 1k8
+TraK0: +1
+Typ obrażeń: sieczne
+Opóźnienie: 5
+Rodzaj biegłości: sejmitar/wakizashi/ninja-to
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 10
+
+Waga: 4~
+@7650426 = ~Proce istnieją od początków zapisywanej historii. Są wykonywane ze skóry lub rzemienia, zakończonego woreczkiem, w który wkłada się pocisk. Procarz chwyta oba końce rzemienia i kręci procą ponad swoją głową. Kiedy zostaje osiągnięta największa szybkość, puszcza jeden ze sznurków kierując pocisk w cel.
+
+PARAMETRY:
+
+TraK0: +1
+Opóźnienie: 6
+Rodzaj biegłości: proca
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 3
+
+Waga: 0~
+@7650427 = ~Włócznia to jeden z najwcześniejszych rodzajów broni, którymi zaczął posługiwać się człowiek. Pierwsze egzemplarze tej broni były wykonane z drewna i zaostrzone na końcu. Kiedy człowiek nauczył się wytapiać metale, groty włóczni były wytwarzane z żelaza i stali. W pewnym momencie zaczęto eksperymentować z różnymi typami grotów; w ten sposób powstały różne typy broni drzewcowej.
+
+PARAMETRY:
+
+Obrażenia: 1k6
+TraK0: +1
+Typ obrażeń: kłute
+Opóźnienie: 6
+Rodzaj biegłości: włócznia
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 5
+
+Waga: 5~
+@7650428 = ~Kij to najprostsza i najmniej efektywna z broni drzewcowych. Może mieć długość od 1,8 do grubo ponad 2 metrów. Wykonuje się go z dębowego drewna i często obija metalem na obu końcach. Do władania nim trzeba używać obu rąk.
+
+PARAMETRY:
+
+Obrażenia: 1k6
+TraK0: +1
+Typ obrażeń: obuchowe
+Opóźnienie: 4
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 5
+
+Waga: 4~
+@7650429 = ~Zwany jest również „bękartem” – zawdzięcza tę nazwę faktowi, że jest skrzyżowaniem miecza długiego i oburęcznego. Ma obusieczne ostrze i długą rękojeść, dzięki czemu można go używać jedną ręką lub oburącz. Jego długość waha się od 120 do 145 centymetrów.
+
+PARAMETRY:
+
+Obrażenia: 2k4
+TraK0: +1
+Typ obrażeń: sieczne
+Opóźnienie: 8
+Rodzaj biegłości: miecz półtoraręczny
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 11
+
+Waga: 10~
+@7650430 = ~Miecz oburęczny pochodzi od miecza długiego. Płatnerze zawsze próbowali ulepszać istniejące odmiany oręża, dlatego w czasie prób nad udoskonaleniem miecza długiego wydłużono jego ostrze. To samo zrobiono z rękojeścią, gdyż do właściwego użycia tej broni były niezbędne obie ręce. Miecze oburęczne służyły zazwyczaj do atakowania rycerzy na koniach i do przełamywania formacji z pik.
+
+PARAMETRY:
+
+Obrażenia: 1k10
+TraK0: +1
+Typ obrażeń: sieczne
+Opóźnienie: 10
+Rodzaj biegłości: miecz oburęczny
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 14
+
+Waga: 15~
+@7650431 = ~Katana to lekko zakrzywiony miecz o jednym ostrzu. Są to prawdopodobnie najostrzejsze miecze jakie kiedykolwiek wykuto, proces ich tworzenia jest długi, trzymany w tajemnicy i jest prawdziwą sztuką. To ostrze jest chyba najważniejszą częścią kultury Kara-Tur. Dotknięcie czy wzięcie do ręki katany samuraja to dla niego obraza i zawsze wywołuje jego gniew. Rzadkością jest by gaijin, czyli obcokrajowiec, posiadał taki miecz. Albo ten gaijin jest serdecznym przyjacielem ważnego ministra, albo zamordował samuraja.
+
+PARAMETRY:
+
+Obrażenia: 1k10
+TraK0: +1
+Typ obrażeń: sieczne
+Opóźnienie: 4
+Rodzaj biegłości: katana
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 6
+
+Waga: 6~
+@7650432 = ~Do tej kategorii zaliczają się obusieczne miecze, miecze wojenne i wojskowe. Bardzo często miecze długie są jednosieczne. Nie istnieje jedna wersja broni tego typu; sposób wykonania i długość zależy od kultury, a nawet miejsca w obrębie jednego narodu, w którym wykuto ostrze. Ich najczęściej występującą wspólną cechą jest długość, wahająca się od 90 do 110 cm. Większość mieczy długich jest obusiecznych i ma zaostrzony koniec. Mimo ostrego końca, miecze te służą do zadawania ran siecznych, a nie kłutych.
+
+PARAMETRY:
+
+Obrażenia: 1k8
+TraK0: +1
+Typ obrażeń: sieczne
+Opóźnienie: 5
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 6
+
+Waga: 4~
+@7650433 = ~Miecz ninja, ninja-to, jest gorszej jakości niż inne klingi z Kara-Tur, takie jak katana. Ninja-to jest krótki i ma proste ostrze, co sprawia, że jest idealnym narzędziem podstępnych ninja. Ninja-to jest też lepszy do walki w zamkniętych przestrzeniach, dając czasem ninja przewagę nad samurajami uzbrojonymi w dłuższą broń.
+
+PARAMETRY:
+
+Obrażenia: 1k8
+TraK0: +1
+Typ obrażeń: sieczne
+Opóźnienie: 4
+Rodzaj biegłości: sejmitar/wakizashi/ninja-to
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 6
+
+Waga: 5~
+@7650434 = ~Pierwszymi mieczami jakie pojawiły się były właśnie krótkie miecze. Najprościej rzecz biorąc, jest to sztylet o ostrzu tak długim, że nie może być dłużej traktowany jak sztylet. Termin „krótki miecz” nie istnieje w żadnych klasyfikacjach mieczy. Tutaj oznacza on dwusieczne ostrze o długości około 60 centymetrów. Jego czubek jest zazwyczaj ostry, co sprawia, że doskonale służy do zadawania ran kłutych.
+
+PARAMETRY:
+
+Obrażenia: 1k6
+TraK0: +1
+Typ obrażeń: kłute
+Opóźnienie: 3
+Rodzaj biegłości: miecz krótki
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 5
+
+Waga: 3~
+@7650435 = ~Wakizashi, czyli miecz pomocniczy, jest niezwykle ważny dla samuraja. Nosi się go przez cały czas, nawet w mieszkaniu, spoczywa blisko samuraja gdy ten śpi. Wykonany z równą pieczołowitością co katana, krótszy miecz, długości 35-60 cm jest niebezpieczną bronią w rękach wyszkolonego szermierza.
+
+PARAMETRY:
+
+Obrażenia: 1k8
+TraK0: +1
+Typ obrażeń: kłute
+Opóźnienie: 3
+Rodzaj biegłości: sejmitar/wakizashi/ninja-to
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 5
+
+Waga: 3~
+@7650436 = ~Konni rycerze nie mogą efektywnie używać długich broni drzewcowych, co sprawiło, że wiele rodzajów broni zostało zaopatrzonych w krótsze drzewce, aby mogły być używane jednoręcznie. Wekiery i cepy bojowe są dwoma tego typu rodzajami broni drzewcowych – młot bojowy kolejnym. Cały jest wykonany ze stali, z dyskami, chroniącymi i wzmacniającymi uchwyt. Dyski te są małe i metalowe, często układane w dekoracyjne kształty. Drzewce ma około 60 cm długości.
+
+PARAMETRY:
+
+Obrażenia: 1k4 +1
+TraK0: +1
+Typ obrażeń: obuchowe
+Opóźnienie: 4
+Rodzaj biegłości: młot bojowy
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 9
+
+Waga: 6~
+@7650437 = ~Toporek to lekka odmiana topora bojowego, służąca głównie do ciskania w przeciwnika z pewnej odległości. Ciężar ostrza jest równoważony do pewnego stopnia przez ostry szpic, skierowany do tyłu. Krótkie stylisko jest zwykle ostro zakończone zarówno u dołu, jak i u góry.
+
+PARAMETRY:
+
+Obrażenia: 1k6 +1
+TraK0: +1
+Typ obrażeń: pocisk
+Opóźnienie: 4
+Rodzaj biegłości: topór
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 4
+
+Waga: 5~
+@7650438 = ~Kusza jest łukiem zatkniętym poprzecznie na drewnianym lub metalowym drzewcu. Zazwyczaj jest wykonana z jesionu albo cisu. Strzela pociskami, które zwane są bełtami.
+
+PARAMETRY:
+
+Obrażenia: +2
+TraK0: +1
+Opóźnienie: 10
+Rodzaj biegłości: kusza
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 12
+
+Waga: 14~
+@7650439 = ~Kusza to łuk zatknięty poprzecznie na drewnianym lub metalowym drzewcu. Zazwyczaj wykonuje się ją z jesionu albo cisu. Strzela pociskami, które zwane są bełtami.
+
+PARAMETRY:
+
+TraK0: +1
+Opóźnienie: 5
+Rodzaj biegłości: kusza
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 8
+
+Waga: 7~
+@650445 = ~Ta potężna broń została stworzona przez boskiego płatnerza sfer. Dla wierzących w Ragnarok ludzi Północy młot ten odegrał pewną rolę w starciu mającym na celu powstrzymać nadejście Ragnaroku przed wyznaczonym mu czasem. Ten szczególny młot bojowy daje swemu posiadaczowi premię do Klasy Pancerza, pozwala używać tej broni z biegłością równą mistrzowi, dodatkowo też zapewnia częściowe odporności na ogień, zimno, kwas, elektryczność i truciznę.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +4
+– Punkty biegłości w młotach bojowych: +5
+– Odporność na ogień, zimno, kwas, elektryczność i truciznę: 50%
+
+Obrażenia: 2k8 +5
+TraK0: +5
+Typ obrażeń: obuchowe
+Opóźnienie: 4
+Rodzaj biegłości: młot bojowy
+Typ broni: 1-ręczna
+
+Waga: 6~
+@650449 = ~Jest to prosty kawałek kutego tytanu, twardego metalu sporej wartości, długości ok. 75 cm. Ta metalowa laska może być w razie potrzeby używana jako prosta broń, jednakże, jeśli do tej maczugi dołączymy obuch czy też inne zakończenie, z łatwością może zmienić się w straszliwą broń w rękach wyszkolonego posiadacza.
+
+PARAMETRY:
+
+Obrażenia: 1k8
+Typ obrażeń: obuchowe
+Opóźnienie: 4
+Rodzaj biegłości: maczuga
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 5
+
+Waga: 3~
+@650450 = ~Ta potężna broń została stworzona przez boskiego płatnerza sfer. Dla wierzących w Ragnarok ludzi Północy młot ten odegrał pewną rolę w starciu mającym na celu powstrzymać nadejście Ragnaroku przed wyznaczonym mu czasem. Ten szczególny młot bojowy daje swemu posiadaczowi premię do Klasy Pancerza, pozwala używać tej broni z biegłością równą mistrzowi, dodatkowo też zapewnia częściowe odporności na ogień, zimno, kwas, elektryczność i truciznę.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +2
+– Punkty biegłości w młotach bojowych: +4
+– Odporność na ogień, zimno, kwas, elektryczność i truciznę: 25%
+
+Obrażenia: 1k10 +4
+TraK0: +4
+Typ obrażeń: obuchowe
+Opóźnienie: 4
+Rodzaj biegłości: młot bojowy
+Typ broni: 1-ręczna
+
+Waga: 6~
+@650452 = ~Na pierwszy rzut oka kostur ten niczym nie różni się od większości innych. Na tym jednakże wyryto liczne przypominające runy pieczęcie, które oblały go srebrzystą otoczką. Ten kostur, mimo swoich ozdób, wygląda na niezwykle ważny. Być może rozsądnym byłoby znaleźć jego pierwotnego właściciela, bądź jego plemię, możliwe, że za przyniesienie tego swoistego totemu można otrzymać nagrodę.
+
+Chociaż rzeczywiście sprawia wrażenie zwykłego kija, posiada kilka pomniejszych magicznych dodatków. Po pierwsze zadaje dodatkowe 1k4 punktów obrażeń obuchowych. Po drugie władający tym kosturem automatycznie otrzymuje premię do TraK0. Po trzecie wreszcie kostur ten raz dziennie pozwala rzucać Błogosławieństwo. Kostur ładuje się automatycznie po upływie określonego okresu czasu.
+
+PARAMETRY:
+
+Specjalne:
+– Dodatkowe obrażenia obuchowe: 1k4
+– TraK0: +2
+
+Właściwości ładunków:
+– Błogosławieństwo, raz dziennie
+
+Obrażenia: 1k6
+Typ obrażeń: obuchowe
+Opóźnienie: 4
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 5
+
+Waga: 4~
+@650458 = ~Polowanie na gorgony to bardzo niebezpieczny sport drowów. Często po udanym polowaniu krew gorgony jest używana do stworzenia nowego pancerza. Ten specjalny pancerz drowów może wytrzymać światło słoneczne na powierzchni.
+
+PARAMETRY:
+
+Specjalne:
+– Odporność na ogień i kwas: +30%
+
+Klasa Pancerza: -2
+
+Wymagania:
+– Siła: 12
+
+Waga: 20~
+@650479 = ~Miecz obusieczny jest połączeniem miecza długiego z siłą i efektywnością miecza oburęcznego. Płatnerze zawsze próbowali ulepszać istniejące odmiany oręża, dlatego w czasie prób nad udoskonaleniem miecza długiego wydłużono jego ostrze. To samo zrobiono z rękojeścią, gdyż do właściwego użycia tej broni były niezbędne obie ręce.
+
+PARAMETRY:
+
+Obrażenia: 1k12
+Typ obrażeń: sieczne
+Opóźnienie: 8
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 9
+
+Waga: 12~
+@650480 = ~To broń należąca do Paddy'ego Niezłomnego. Jest nią miecz obusieczny, wykonany specjalnie dla niziołka, jednak jego magiczne zdolności stały się dostępnymi dlań dopiero w Lasach Tethyru.
+
+PARAMETRY:
+
+Obrażenia: 1k12 +2
+TraK0: +2
+Typ obrażeń: sieczne
+Opóźnienie: 5
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 6
+
+Waga: 5~
+@650484 = ~Pieniądze i surowce zainwestowane w Kołczan Obfitości sprawiły, że przedmiot ten zyskał jeszcze większe magiczne właściwości.
+
+PARAMETRY:
+
+Specjalne:
+– Nieograniczona liczba strzał +2
+
+Waga: 0~
+@650488 = ~Pierścień ochrony +3: „Pierścień Strażnika”
+Strażnik był nieśmiertelnym wartownikiem, mającym chronić grobowiec, w którym złożono ciało księżniczki Akanal. Przez millennia szacunek dla miejsca pochówku wyparował z pamięci królewskiej rodziny, i wielu poszukiwaczy przygód próbowało szczęścia w starciu ze Strażnikiem. Oczywistym było, że w końcu zostanie pokonany, a kiedy tak się stało, pierścień był jednym z wielu skarbów wyniesiony z grobowca przez zwycięzcę.
+
+PARAMETRY:
+
+Klasa Pancerza: +3
+Rzuty obronne: +3~
+@650492 = ~Nieznane są dzieje tej broni. Dał ci ją łowca Crowley z życzeniem, by została naostrzona, co też zostało uczynione, teraz zaś niesiesz mu ją do lasów na północ od Amn. Ten szczególny topór daje swemu posiadaczowi premię do Klasy Pancerza, pozwala używać tej broni z biegłością równą mistrzowi, dodatkowo też zapewnia częściowe odporności na ogień, zimno, kwas, elektryczność i truciznę.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +2
+– Punkty biegłości w toporach: +4
+– Odporność na ogień, zimno, kwas, elektryczność i truciznę: 25%
+
+Obrażenia: 2k8 +5
+TraK0: +5
+Typ obrażeń: sieczne
+Opóźnienie: 3
+Rodzaj biegłości: topór
+
+Waga: 7~
+@650513 = ~W świątyniach Waukeen rozsianych po całym Faerûnie można znaleźć kilkanaście takich tarcz. Kościół wytwarza te zbroje i sprzedaje przedsiębiorczym poszukiwaczom przygód. W zamian za moce ukryte w tarczach, są oni zobowiązani nie zakrywać tarcz z przodu i zachowywać je w pierwotnym stanie. Jeżeli nabywca tarczy nie zgadza się na te warunki, wówczas moc tarczy zanika. W ten sposób dziesiątki poszukiwaczy przygód przemierzają krainy królestwa, mając złotą podobiznę Waukeen na ramieniu.
+
+PARAMETRY:
+
+Specjalne:
+– Rzuty obronne: +2
+– Odporność na magię: +10%
+
+Klasa Pancerza: +3
+
+Waga: 4~
+@650515 = ~Jedynymi materialnymi częściami tej lodowej broni są garda, rękojeść i gałka na rękojeści, które zostały wykonane z lśniącego srebra i stali. Broń powstała w roku 1099 KD, zaś jej twórczynią była wybranka bogini Auril, Ihanora Łaskawa. Ihanora przemierzyła północne tereny, walcząc nieustępliwie z tymi wszystkimi, którzy usiłowali znaleźć schronienie przed chłodem lub walczyli z jego oddziaływaniem. Podróżowała w kompanii yetich, lodowych olbrzymów oraz białego smoka, mrożąc wszystko dookoła. Ihanora została pokonana w roku 1108 KD przez cieszącą się złą sławą Brygadę Czerwonej Maski, dowodzoną przez bezwzględnego zabójcę znanego jako Zawzięty Harley.
+
+PARAMETRY:
+
+Specjalne: 
+– 2% szans na zamienienie celu w bryłę lodu
+
+Obrażenia: 2k4 +2
+TraK0: +2
+Typ obrażeń: od zimna
+Opóźnienie: 6
+Rodzaj biegłości: miecz półtoraręczny
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 9
+
+Waga: 10~
+@650518 = ~Włócznia to jeden z najwcześniejszych rodzajów broni, którymi zaczął posługiwać się człowiek. Pierwsze egzemplarze tej broni były wykonane z drewna i zaostrzone na końcu. Kiedy człowiek nauczył się wytapiać metale, groty włóczni były wytwarzane z żelaza i stali. W pewnym momencie zaczęto eksperymentować z różnymi typami grotów; w ten sposób powstały różne typy broni drzewcowej. Ta włócznia odbiega jednak nieco od standardu, z racji kilku ulepszeń. Na grocie uczyniono kilka karb, by zwiększyć ilość obrażeń zadawanych, gdy grot jest wyjmowany z ciała ofiary, drzewce z kolei na całej długości wzmocnione zostało stalowymi kółkami, mającymi na celu zapobiec rozłamanie broni, a które zaopatrzone zostały w małe wysunięte pod różnymi kątami ostrza. Grubszy koniec wetknięto w oprawę z lanego metalu, dzięki czemu można nią zadawać także obrażenia obuchowe.
+
+PARAMETRY:
+
+Obrażenia: 1k6 +1 (kłute)
+Obrażenia: 1k4 +1 (obuchowe)
+Obrażenia: 1k4 +1 (sieczne)
+TraK0: +1
+Typ obrażeń: kłute
+Zasięg: 70
+Opóźnienie: 5
+Rodzaj biegłości: włócznia
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 5
+
+Waga: 5~
+@650525 = ~Te ostrza płatnerze stworzyli bardom, by mogli oni używać naprawdę potężnych broni. Tę Klingę śpiewnych czarów posiada <PLAYER1>, stanowi ona dar Akademii Bardów w Silverymoon i akceptuje swego aktualnego posiadacza. Tylko wybrany przez Ostrze może użyć tej broni, ktokolwiek inny spróbuje dobyć je z pochwy zostanie straszliwie poparzony, a nawet doszczętnie spalony. Ta szczególna Klinga śpiewnych czarów daje swemu posiadaczowi premię do Klasy Pancerza, pozwala używać tej broni z biegłością równą mistrzowi, dodatkowo też zapewnia częściowe odporności na ogień, zimno, kwas, elektryczność i truciznę.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +4
+– Punkty biegłości w długich mieczach: +5
+– Odporność na ogień, zimno, kwas, elektryczność i truciznę: 50%
+
+Obrażenia: 2k8 +5
+TraK0: +5
+Typ obrażeń: sieczne
+Opóźnienie: 3
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Waga: 3~
+@650526 = ~Te ostrza płatnerze stworzyli bardom, by mogli oni używać naprawdę potężnych broni. Tę Klingę śpiewnych czarów posiada <PLAYER2>, stanowi ona dar Akademii Bardów w Silverymoon i akceptuje swego aktualnego posiadacza. Tylko wybrany przez Ostrze może użyć tej broni, ktokolwiek inny spróbuje dobyć je z pochwy zostanie straszliwie poparzony, a nawet doszczętnie spalony. Ta szczególna Klinga śpiewnych czarów daje swemu posiadaczowi premię do Klasy Pancerza, pozwala używać tej broni z biegłością równą mistrzowi, dodatkowo też zapewnia częściowe odporności na ogień, zimno, kwas, elektryczność i truciznę
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +4
+– Punkty biegłości w długich mieczach: +5
+– Odporność na ogień, zimno, kwas, elektryczność i truciznę: 50%
+
+Obrażenia: 2k8 +5
+TraK0: +5
+Typ obrażeń: sieczne
+Opóźnienie: 3
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Waga: 3~
+@650527 = ~Te ostrza płatnerze stworzyli bardom, by mogli oni używać naprawdę potężnych broni. Tę Klingę śpiewnych czarów posiada <PLAYER3>, stanowi ona dar Akademii Bardów w Silverymoon i akceptuje swego aktualnego posiadacza. Tylko wybrany przez Ostrze może użyć tej broni, ktokolwiek inny spróbuje dobyć je z pochwy zostanie straszliwie poparzony, a nawet doszczętnie spalony. Ta szczególna Klinga śpiewnych czarów daje swemu posiadaczowi premię do Klasy Pancerza, pozwala używać tej broni z biegłością równą mistrzowi, dodatkowo też zapewnia częściowe odporności na ogień, zimno, kwas, elektryczność i truciznę
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +4
+– Punkty biegłości w długich mieczach: +5
+– Odporność na ogień, zimno, kwas, elektryczność i truciznę: 50%
+
+Obrażenia: 2k8 +5
+TraK0: +5
+Typ obrażeń: sieczne
+Opóźnienie: 3
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Waga: 3~
+@650528 = ~Te ostrza płatnerze stworzyli bardom, by mogli oni używać naprawdę potężnych broni. Tę Klingę śpiewnych czarów posiada <PLAYER4>, stanowi ona dar Akademii Bardów w Silverymoon i akceptuje swego aktualnego posiadacza. Tylko wybrany przez Ostrze może użyć tej broni, ktokolwiek inny spróbuje dobyć je z pochwy zostanie straszliwie poparzony, a nawet doszczętnie spalony. Ta szczególna Klinga śpiewnych czarów daje swemu posiadaczowi premię do Klasy Pancerza, pozwala używać tej broni z biegłością równą mistrzowi, dodatkowo też zapewnia częściowe odporności na ogień, zimno, kwas, elektryczność i truciznę
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +4
+– Punkty biegłości w długich mieczach: +5
+– Odporność na ogień, zimno, kwas, elektryczność i truciznę: 50%
+
+Obrażenia: 2k8 +5
+TraK0: +5
+Typ obrażeń: sieczne
+Opóźnienie: 3
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Waga: 3~
+@650529 = ~Te ostrza płatnerze stworzyli bardom, by mogli oni używać naprawdę potężnych broni. Tę Klingę śpiewnych czarów posiada <PLAYER5>, stanowi ona dar Akademii Bardów w Silverymoon i akceptuje swego aktualnego posiadacza. Tylko wybrany przez Ostrze może użyć tej broni, ktokolwiek inny spróbuje dobyć je z pochwy zostanie straszliwie poparzony, a nawet doszczętnie spalony. Ta szczególna Klinga śpiewnych czarów daje swemu posiadaczowi premię do Klasy Pancerza, pozwala używać tej broni z biegłością równą mistrzowi, dodatkowo też zapewnia częściowe odporności na ogień, zimno, kwas, elektryczność i truciznę
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +4
+– Punkty biegłości w długich mieczach: +5
+– Odporność na ogień, zimno, kwas, elektryczność i truciznę: 50%
+
+Obrażenia: 2k8 +5
+TraK0: +5
+Typ obrażeń: sieczne
+Opóźnienie: 3
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Waga: 3~
+@650530 = ~Te ostrza płatnerze stworzyli bardom, by mogli oni używać naprawdę potężnych broni. Tę Klingę śpiewnych czarów posiada <PLAYER6>, stanowi ona dar Akademii Bardów w Silverymoon i akceptuje swego aktualnego posiadacza. Tylko wybrany przez Ostrze może użyć tej broni, ktokolwiek inny spróbuje dobyć je z pochwy zostanie straszliwie poparzony, a nawet doszczętnie spalony. Ta szczególna Klinga śpiewnych czarów daje swemu posiadaczowi premię do Klasy Pancerza, pozwala używać tej broni z biegłością równą mistrzowi, dodatkowo też zapewnia częściowe odporności na ogień, zimno, kwas, elektryczność i truciznę
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +4
+– Punkty biegłości w długich mieczach: +5
+– Odporność na ogień, zimno, kwas, elektryczność i truciznę: 50%
+
+Obrażenia: 2k8 +5
+TraK0: +5
+Typ obrażeń: sieczne
+Opóźnienie: 3
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Waga: 3~
+@650532 = ~Te ostrza płatnerze stworzyli bardom, by mogli oni używać naprawdę potężnych broni. Tylko bard może użyć tego ostrza, ktokolwiek inny spróbuje dobyć je z pochwy zostanie straszliwie poparzony, a nawet doszczętnie spalony. Ta szczególna Klinga śpiewnych czarów daje swemu posiadaczowi premię do Klasy Pancerza, pozwala używać tej broni z biegłością równą mistrzowi, dodatkowo też zapewnia częściowe odporności na ogień, zimno, kwas, elektryczność i truciznę.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +2
+– Punkty biegłości w długich mieczach: +4
+– Odporność na ogień, zimno, kwas, elektryczność i truciznę: 25%
+
+Obrażenia: 1k10 +4
+TraK0: +4
+Typ obrażeń: sieczne
+Opóźnienie: 4
+Rodzaj biegłości: miecz krótki
+Typ broni: 1-ręczna
+
+Waga: 3~
+@650540 = ~Strzały lekkie, jest sama nazwa wskazuje, służą do strzelania na daleki dystans. Często wykorzystuje się je do polowań. Większość z nich jest wykonana z jesionu lub brzozy i mierzy od 75 do 100 cm. Grot tej strzały został pokryty srebrem, co czyni ją skuteczną przeciwko likantropom, nieumarłym i innym, zazwyczaj odpornym na strzały, potworom.
+
+PARAMETRY:
+
+Specjalne:
+– Posiada pokryty srebrem grot
+
+Obrażenia: 1k6
+Typ obrażeń: pocisk
+Wyrzutnia: łuk
+
+Waga: 0~
+@650544 = ~Standardowy płaszcz szermierza jest noszony przez wielu mistrzów miecza, których kontentuje jego luźność i obfitość fałd, które mogą zaplątać wrogą broń w grubą tkaninę. Ten płaszcz zapewnia nieco ochrony przed bronią sieczną i kłutą, ponadto raz na dzień może stawać się „wetkniętym” w potężniejszą osłonę.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza przeciw broniom siecznym i kłutym: +2
+– Rzuty obronne: +2
+
+Właściwości ładunków:
+– Ochrona podobna do Kamiennej skóry, chroniąca przed 5 najbliższymi atakami, raz dziennie
+
+Waga: 6~
+@650548 = ~Szale sprawiedliwości: Ten krótki miecz należał do Tardetha Stepogrona z Kompanii Ośmiorga. Interesujący jest sposób, w jaki znalazł się w twoim posiadaniu. Kupiony nielegalnie od pasera, podniesiony ze zwłok zamordowanego Tardetha, czy też zabrany – po wślizgnięciu się do obozu Kompanii – z ich dobytku bez ich wiedzy?
+Być może też w ogóle go nie posiadasz, i najzwyczajniej w świecie ulegasz złudzeniu posiadania go, bowiem czytasz to dzięki magicznemu migotaniu w rozmiarze około 1280 na 1024.
+
+PARAMETRY:
+
+Specjalne:
+– Dwa dodatkowe ataki na rundę
+– Punkty biegłości w krótkich mieczach +3
+– Każda trafiona istota musi wykonać rzut obronny przeciw różdżkom z modyfikatorem -2 albo zostanie spowolniona na okres jednej rundy
+
+Obrażenia: 1k6 +3
+TraK0: +3
+Typ obrażeń: kłute
+Opóźnienie: 0
+Rodzaj biegłości: miecz krótki
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 5
+
+Waga: 2~
+@7650549 = ~Najpowszechniej używany rodzaj topora bojowego składa się ze styliska o długości metra do półtora z osadzonym szerokim, półokrągłym ostrzem, często zaopatrzonym również w szpice, skierowane do tyłu i ku górze.
+
+PARAMETRY:
+
+Obrażenia: 1k8 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Opóźnienie: 7
+Rodzaj biegłości: topór
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 10
+
+Waga: 6~
+@650551 = ~Kolczuga jest wykonana z przeplatających się metalowych kółeczek. Zawsze nakłada się ją na kubrak z pikowanego materiału; ma to zapobiec bolesnym otarciom i złagodzić siłę ciosów. Magiczne wzmocnienie tej zbroi sprawia, że zapewnia ona dodatkową ochronę. Ta potężna zbroja została wykuta przez Throma Mocarza w Hlondeth.
+
+PARAMETRY:
+
+Klasa Pancerza: 0
+
+Wymagania:
+– Siła: 8
+
+Waga: 10~
+@7650552 = ~Typowe sztylety posiadają ostro zakończone, dwusieczne ostrza, w odróżnieniu od zwykłych noży, które są jednosieczne i nieco krótsze. 
+
+PARAMETRY:
+
+Obrażenia: 1k8 +2
+TraK0: +4
+Typ obrażeń: kłute
+Opóźnienie: 1
+Rodzaj biegłości: sztylet
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 3
+
+Waga: 1~
+@7650553 = ~Cep bojowy składa się z solidnego drzewca, służącego za uchwyt, do którego przymocowany jest bądź gruby metalowy pręt, bądź nabijany ostrymi kawałkami metalu lub kamieni drąg, lub też żelazna kula ze szpikulcami. Te dwa elementy łączono zwykle krótkim łańcuchem lub mocnymi rzemieniami. Broń ta wywodzi się od cepów używanych do młócenia zboża.
+
+PARAMETRY:
+
+Obrażenia: 1k8 +5
+TraK0: +4
+Typ obrażeń: obuchowe
+Opóźnienie: 7
+Rodzaj biegłości: cep bojowy/morgensztern
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 13
+
+Waga: 12~
+@7650554 = ~Halabarda to jeden z najczęściej używanych rodzajów broni drzewcowej, zakończony zakrzywionym ostrzem w kształcie topora na końcu 1,5 do 2,5 metrowego drzewca. Na przedłużeniu drzewca znajduje się długi szpic przypominający włócznię lub pikę. Po drugiej stronie ostrza znajduje się hak do przebijania zbroi i ściągania konnych z siodła. Można powiedzieć, że halabarda to skrzyżowanie włóczni z toporem.
+
+PARAMETRY:
+
+Obrażenia: 1k12 +1
+TraK0: +2
+Typ obrażeń: kłute
+Opóźnienie: 8
+Rodzaj biegłości: halabarda
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 13
+
+Waga: 13~
+@650556 = ~Najlepsza (i najcięższa) zbroja, jaką wojownik może zdobyć – zarówno pod względem wyglądu, jak i ochrony, którą zapewnia. Jej znakomicie dopasowane, połączone elementy z litego metalu są specjalnie modelowane, by jak najlepiej odbijały tak uderzenia broni różnego typu, jak i strzały. Zwykle zbroja tego rodzaju jest bogato zdobiona – artystycznie grawerowana i upiększana różnymi dodatkami. Ten pancerz +5 został wykuty przez Throma Mocarza w Hlondeth.
+
+PARAMETRY:
+
+Klasa Pancerza: -4
+
+Wymagania:
+– Siła: 15
+
+Waga: 20~
+@650558 = ~Ta tarcza z dobrze dobranych komponentów została wykuta przez Throma Mocarza w Hlondeth.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza przeciw broni strzeleckiej: +2
+
+Klasa Pancerza: +6
+
+Wymagania:
+– Siła: 10
+
+Waga: 10~
+@7650559 = ~Włócznia to jeden z najwcześniejszych rodzajów broni, którymi zaczął posługiwać się człowiek. Pierwsze egzemplarze tej broni były wykonane z drewna i zaostrzone na końcu. Kiedy człowiek nauczył się wytapiać metale, groty włóczni były wytwarzane z żelaza i stali. W pewnym momencie zaczęto eksperymentować z różnymi typami grotów; w ten sposób powstały różne typy broni drzewcowej.
+
+PARAMETRY:
+
+Obrażenia: 1k10
+TraK0: +4
+Typ obrażeń: kłute
+Opóźnienie: 4
+Rodzaj biegłości: włócznia 
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 5
+
+Waga: 4~
+@650561 = ~Zbroja paskowa jest odmianą zbroi folgowej, w której metalowe pasy są przynitowane pionowo, a nie poziomo, do spodniej warstwy, miękkiej, szytej z materiału i skóry. Ponieważ zbroja ta nie jest zbyt elastyczna, w znacznym stopniu ogranicza w walce noszącego ją wojownika. Ten egzemplarz zbroi wykuty został przez Throma Mocarza w Hlondeth i daje noszącemu premię +4 do jego Klasy Pancerza.
+
+PARAMETRY:
+
+Klasa Pancerza: 1
+
+Wymagania:
+– Siła: 8
+
+Waga: 10~
+@7650562 = ~Do tej kategorii zaliczają się obusieczne miecze, miecze wojenne i wojskowe. Bardzo często miecze długie są jednosieczne. Nie istnieje jedna wersja broni tego typu; sposób wykonania i długość zależy od kultury, a nawet miejsca w obrębie jednego narodu, w którym wykuto ostrze. Ich najczęściej występującą wspólną cechą jest długość, wahająca się od 90 do 110 cm. Większość mieczy długich jest obusiecznych i ma zaostrzony koniec. Mimo ostrego końca, miecze te służą do zadawania ran siecznych, a nie kłutych. 
+
+PARAMETRY:
+
+Obrażenia: 1k8 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Opóźnienie: 5
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 6
+
+Waga: 3~
+@7650563 = ~Konni rycerze nie mogą efektywnie używać długich broni drzewcowych, co sprawiło, że wiele rodzajów broni zostało zaopatrzonych w krótsze drzewce, aby mogły być używane jednoręcznie. Wekiery i cepy bojowe są dwoma tego typu rodzajami broni drzewcowych – młot bojowy kolejnym. Cały jest wykonany ze stali, z dyskami, chroniącymi i wzmacniającymi uchwyt. Dyski te są małe i metalowe, często układane w dekoracyjne kształty. Drzewce ma około 60 cm długości.
+
+PARAMETRY:
+
+Obrażenia: 2k6 +3
+TraK0: +4
+Typ obrażeń: obuchowe
+Opóźnienie: 3
+Rodzaj biegłości: młot bojowy
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 9
+
+Waga: 5~
+@650566 = ~To pudełko z narzędziami zawiera różnorakie małe próbniki, wytrychy, szczypce do cięcia drutu, pilniki, dłuta, nożyce, duży wybór małych wkrętaków, obcęgi i wiele innych przydatnych dla złodzieja narzędzi. Zestaw może być użyteczny przy próbie rozbrojenia pułapki, otwarcia zamka czy dokonania kradzieży, kiedy cel stanowi wyzwanie.
+
+PARAMETRY:
+
+Specjalne:
+– Otwieranie zamków: +30%
+– Wykrywanie pułapek: +15%
+– Kradzież kieszonkowa: +15%
+Użycie: włóż do przegródki Tarczy~
+@650568 = ~Niezależnie od tego czy miecz ten został stworzony do używania w służbie Torma czy Tyra, Śmiałek, były poszukiwacz przygód, który obecnie handluje w sklepie z bronią i zbrojami w Hlondeth, dobrze z nim sobie poczynał w swoich dawnych bojach. Dzięki magii czy błogosławieństwu, to cienkie i lekkie ostrze jest przepełnione mocą, która daje używającemu zdolność walki z taką prędkością i gracją, jak gdyby sztuka walki mieczem upodobniła się do tańca.
+
+PARAMETRY:
+
+Specjalne: 
+– Władający znajduje się pod wpływem Młyńca, wliczając w to karę -4 do trafienia i obrażeń
+
+Obrażenia: 1k8 +4
+TraK0: +4
+Typ obrażeń: kłute
+Opóźnienie: 1
+Rodzaj biegłości: miecz długi
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 6
+
+Waga: 1~
+@650602 = ~U szczytu swej krótkotrwałej chwały, elfie Miasto Pieśni słynęło ze swej wspaniałej muzyki, teatru i magii. Elfowie z Cormanthyru stworzyli artefakty, równie potężne, co i piękne, które do dziś są przedmiotem poszukiwań łowców skarbów i poszukiwaczy przygód.
+
+Ta znakomicie wyrzeźbiona w drzewie różanym, udekorowana złotolistym filigranem, harfa, jest jednym z artefaktów, które demonstrują najwyższą maestrię elfiego rękodzielnictwa. Pomijając zawartą w niej magię, ta ręcznie wykonana harfa jest przykładem doskonałości rzeźbienia w drewnie. Udowadniają to – nawet po upływie przeszło pięciu stuleci – gładkie jak szkło krawędzie, idealnie wpasowane okucia, skomplikowane rytownictwo i lśniące wykończenie. Złocenia, które przyozdabiają harfę, w ogóle nie zmatowiały, a delikatne złote struny migoczą, gdy padnie na nie światło.
+
+Niezależnie od jakości wykonania tej harfy, została ona ongiś wzmocniona magią przez kilku najpotężniejszych w Myth Drannor arcymagów. Złote struny, wszystkie siedem spośród nich, wibrują w rezonansie ze Splotem. Przymioty poszczególnych strun nie mogą zostać przewidziane, zanim harfa nie wybrzmi, po Faerûnie porozrzucanych jest jednak relatywnie sporo harf z Myth Drannor, a wszystkie one mają podobne właściwości. Część z nich została poznana i zbadana, wliczając w to zwiększenie ilości rzucanych zaklęć na rundę, zmianę charakteru słuchacza, możliwość stałej głuchoty, zwiększenie liczby ataków na rundę czy wzrost na stałe charyzmy.
+
+Kiedykolwiek któraś ze strun harfy z Myth Drannor zostanie szarpnięta, spowoduje to jeden z powyższych skutków – bądź przedtem nieznany, losowy wybrany – który obejmie słuchacza lub słuchaczy, na dobre czy na złe. Uwolniona magia struny niszczy ją w trakcie tego, a kiedy wszystkie złote struny zostaną zagrane, harfa straci swoje magiczne właściwości.
+
+* Finalista nagrody LpCB '02 (Loteria przedmiototwórcza CBissona)~
+@650603 = ~U szczytu swej krótkotrwałej chwały, elfie Miasto Pieśni słynęło ze swej wspaniałej muzyki, teatru i magii. Elfowie z Cormanthyru stworzyli artefakty, równie potężne, co i piękne, które do dziś są przedmiotem poszukiwań łowców skarbów i poszukiwaczy przygód.
+
+Ta znakomicie wyrzeźbiona w drzewie różanym, udekorowana złotolistym filigranem, harfa, jest jednym z artefaktów, które demonstrują najwyższą maestrię elfiego rękodzielnictwa. Pomijając zawartą w niej magię, ta ręcznie wykonana harfa jest przykładem doskonałości rzeźbienia w drewnie. Udowadniają to – nawet po upływie przeszło pięciu stuleci – gładkie jak szkło krawędzie, idealnie wpasowane okucia, skomplikowane rytownictwo i lśniące wykończenie. Złocenia, które przyozdabiają harfę, w ogóle nie zmatowiały, a delikatne złote struny migoczą, gdy padnie na nie światło.
+
+Niezależnie od jakości wykonania tej harfy, została ona ongiś wzmocniona magią przez kilku najpotężniejszych w Myth Drannor arcymagów. Złote struny, wszystkie sześć spośród nich, wibrują w rezonansie ze Splotem. Przymioty poszczególnych strun nie mogą zostać przewidziane, zanim harfa nie wybrzmi, po Faerûnie porozrzucanych jest jednak relatywnie sporo harf z Myth Drannor, a wszystkie one mają podobne właściwości. Część z nich została poznana i zbadana, wliczając w to zwiększenie ilości rzucanych zaklęć na rundę, zmianę charakteru słuchacza, możliwość stałej głuchoty, zwiększenie liczby ataków na rundę czy wzrost na stałe charyzmy.
+
+Kiedykolwiek któraś ze strun harfy z Myth Drannor zostanie szarpnięta, spowoduje to jeden z powyższych skutków – bądź przedtem nieznany, losowy wybrany – który obejmie słuchacza lub słuchaczy, na dobre czy na złe. Uwolniona magia struny niszczy ją w trakcie tego, a kiedy wszystkie złote struny zostaną zagrane, harfa straci swoje magiczne właściwości.
+
+* Finalista nagrody LpCB '02 (Loteria przedmiototwórcza CBissona)~
+@650604 = ~U szczytu swej krótkotrwałej chwały, elfie Miasto Pieśni słynęło ze swej wspaniałej muzyki, teatru i magii. Elfowie z Cormanthyru stworzyli artefakty, równie potężne, co i piękne, które do dziś są przedmiotem poszukiwań łowców skarbów i poszukiwaczy przygód.
+
+Ta znakomicie wyrzeźbiona w drzewie różanym, udekorowana złotolistym filigranem, harfa, jest jednym z artefaktów, które demonstrują najwyższą maestrię elfiego rękodzielnictwa. Pomijając zawartą w niej magię, ta ręcznie wykonana harfa jest przykładem doskonałości rzeźbienia w drewnie. Udowadniają to – nawet po upływie przeszło pięciu stuleci – gładkie jak szkło krawędzie, idealnie wpasowane okucia, skomplikowane rytownictwo i lśniące wykończenie. Złocenia, które przyozdabiają harfę, w ogóle nie zmatowiały, a delikatne złote struny migoczą, gdy padnie na nie światło.
+
+Niezależnie od jakości wykonania tej harfy, została ona ongiś wzmocniona magią przez kilku najpotężniejszych w Myth Drannor arcymagów. Złote struny, wszystkie pięć spośród nich, wibrują w rezonansie ze Splotem. Przymioty poszczególnych strun nie mogą zostać przewidziane, zanim harfa nie wybrzmi, po Faerûnie porozrzucanych jest jednak relatywnie sporo harf z Myth Drannor, a wszystkie one mają podobne właściwości. Część z nich została poznana i zbadana, wliczając w to zwiększenie ilości rzucanych zaklęć na rundę, zmianę charakteru słuchacza, możliwość stałej głuchoty, zwiększenie liczby ataków na rundę czy wzrost na stałe charyzmy.
+
+Kiedykolwiek któraś ze strun harfy z Myth Drannor zostanie szarpnięta, spowoduje to jeden z powyższych skutków – bądź przedtem nieznany, losowy wybrany – który obejmie słuchacza lub słuchaczy, na dobre czy na złe. Uwolniona magia struny niszczy ją w trakcie tego, a kiedy wszystkie złote struny zostaną zagrane, harfa straci swoje magiczne właściwości.
+
+* Finalista nagrody LpCB '02 (Loteria przedmiototwórcza CBissona)~
+@650605 = ~U szczytu swej krótkotrwałej chwały, elfie Miasto Pieśni słynęło ze swej wspaniałej muzyki, teatru i magii. Elfowie z Cormanthyru stworzyli artefakty, równie potężne, co i piękne, które do dziś są przedmiotem poszukiwań łowców skarbów i poszukiwaczy przygód.
+
+Ta znakomicie wyrzeźbiona w drzewie różanym, udekorowana złotolistym filigranem, harfa, jest jednym z artefaktów, które demonstrują najwyższą maestrię elfiego rękodzielnictwa. Pomijając zawartą w niej magię, ta ręcznie wykonana harfa jest przykładem doskonałości rzeźbienia w drewnie. Udowadniają to – nawet po upływie przeszło pięciu stuleci – gładkie jak szkło krawędzie, idealnie wpasowane okucia, skomplikowane rytownictwo i lśniące wykończenie. Złocenia, które przyozdabiają harfę, w ogóle nie zmatowiały, a delikatne złote struny migoczą, gdy padnie na nie światło.
+
+Niezależnie od jakości wykonania tej harfy, została ona ongiś wzmocniona magią przez kilku najpotężniejszych w Myth Drannor arcymagów. Złote struny, wszystkie cztery spośród nich, wibrują w rezonansie ze Splotem. Przymioty poszczególnych strun nie mogą zostać przewidziane, zanim harfa nie wybrzmi, po Faerûnie porozrzucanych jest jednak relatywnie sporo harf z Myth Drannor, a wszystkie one mają podobne właściwości. Część z nich została poznana i zbadana, wliczając w to zwiększenie ilości rzucanych zaklęć na rundę, zmianę charakteru słuchacza, możliwość stałej głuchoty, zwiększenie liczby ataków na rundę czy wzrost na stałe charyzmy.
+
+Kiedykolwiek któraś ze strun harfy z Myth Drannor zostanie szarpnięta, spowoduje to jeden z powyższych skutków – bądź przedtem nieznany, losowy wybrany – który obejmie słuchacza lub słuchaczy, na dobre czy na złe. Uwolniona magia struny niszczy ją w trakcie tego, a kiedy wszystkie złote struny zostaną zagrane, harfa straci swoje magiczne właściwości.
+
+* Finalista nagrody LpCB '02 (Loteria przedmiototwórcza CBissona)~
+@650607 = ~Dzięki potężnym zauroczeniom nałożonym na ten kamień ioun, jest to skarb niezwykle poszukiwany przez czarodziejów i magów.
+
+PARAMETRY:
+
+Specjalne:
+– Kiedy kamień jest używany, pozwala noszącemu instynktownie wiedzieć, gdzie atakować ukrywającą się postać, bez użycia Prawdziwego widzenia czy magii rozproszeń. ~
+@650609 = ~Jest to ciężki, kwadratowy tom, grubo owinięty beżowym pergaminem i zabezpieczony klonowymi deskami, pokrytymi wypaloną skórą. Księga wygląda na często używaną, ale nie jest zniszczona. Nie chronią jej żadne pułapki, a mosiężne sprzążki i bogato zdobione opaski udowadniają, że jest to zaginiona księga zaklęć Desmondala.
+
+Desmondal był dostojnym magiem z Athkatli, który zmarł z powodu zimowej gorączki siedemdziesiąt lat temu. Ledwo kilku czarodziei po uiszczeniu wysokiej opłaty otrzymało prawo do skopiowania poszczególnych zaklęć jego autorstwa, kiedy amnijski kupiec Oristel sprzedał owoce jego pracy. Nabywca Foliału i jego obecne miejsce pobytu są nieznane.
+
+W Foliale znajduje się dziesięć czarów, których mag może się nauczyć bez żadnych dodatkowych wymagań. Kiedy zapamięta on zaklęcie, może je rzucać z pamięci, jednakże formuła nadal pozostanie w woluminie, w przeciwieństwie do zwojów, które zostałyby zniszczone.
+Choć możliwe jest zapamiętanie czaru, nadal trzeba posiadać Foliał by go rzucić. Aby to zrobić, po prostu umieść księgę w polu na podręczny przedmiot.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Szczęście, Eksplodująca czaszka, Klosz niewrażliwości mniejszej, Ochrona przed elektrycznością, Przeszywająca magia, Zamiana kamienia w ciało, Tęczowe kolory, Projekcja duplikatu, Słowo mocy: oślepienie, Wyssanie energii, raz dziennie każdy.
+Specjalne: zaklęcia są rzucane z mocą dziewięciopoziomowego maga, niewykorzystane czary przepadają, ale nie są usuwane z księgi.
+
+* Zdobywca drugiego miejsca nagrody LpCB '02 (Loteria przedmiototwórcza CBissona)~
+@650611 = ~Ten wykonany z kutej stali pierścień może zostać nałożony na dowolny palec. Przy każdym ustawieniu bursztynu pozostaje zimny w dotyku, niezależnie od czasu poświęconego na jego ogrzanie. Pierścień ten ma pewne proste właściwości magiczne, które powodują, że noszący staje się eteryczny. Tak długo jak przedmiot ten pozostaje w Pierwszej sferze materialnej, będzie powodować, że ktokolwiek go założy, by przenikać sfery, zyska odporność na naturalne istoty jak niedźwiedzie, lwy, wilki i podobne.
+
+PARAMETRY:
+
+Specjalne:
+– Chroni noszącego przed zwierzętami~
+@650613 = ~Ta wspaniała, tworząca wraz z Mieczem Belvina parę, tarcza ma długą i chwalebną historię.
+
+W Roku Postępującej Wiosny, zachodnie Krainy Środka dotknęły nagłe i drastyczne zmiany klimatyczne. Krótka pora deszczowa i nieprzyjemnie gorące lato zaowocowało powszechną suszą. Obniżył się poziom wód Jeziora Odległego Morza, a jego grząskie i bagniste brzegi bujnie obrosły trzciną. Wielka pustynia Anauroch sięgnęła dalej na południe.
+
+Ponad trzysta lat temu, wraz z piaskami pustyni, na południe maszerowały gobliny. W zimie 1089, Izac Uthor zebrał ich armię w pobliżu wioski Thandril. Jej zastępy rychło objęły dwieście tysięcy goblinów, dziesiątki tysięcy stowarzyszonych orków i koboldów i kilka tysięcy hobgoblinów, które dowodziły oddziałami swoich pobratymców. Oczywiście, nawet w sile ćwierć miliona walczących ciężko było marzyć choćby o zajęciu, a co dopiero podbiciu, całych Zachodnich Krain na północ od Pól Umarłych. W Cormyrze, Krawędzi Wzgórza, Tilverton, Soubar, Dolinie Cieni i wszystkich krainach na linii ataku prowadzono pełne napięcia rozmowy.
+
+Do Krawędzi Wzgórza wysłano wojskowe rezerwy i regularne oddziały, by dołączyły do głównych sił zbieranych przeciwko goblinom. Pochodziły z Beregostu, Wrót Baldura, Berdusk, Iriaeboru, Elturelu, Scornubel, Soubar i z wyżyn Wysokich Wrzosowisk. Ledwo przegrupowano wszystkie oddziały, znalazł się dla nich przywódca: Artur Belvin, dowódca sił z Soubar. Trzymał w dłoni swą tarczę, gdy przed świtem na polach zebrały się wojska; gotowe walczyć z wrogiem na śmierć i życie. Sam Belvin zgładził ponad sześćdziesięciu z hordy goblinów, lecz wszystko nadaremnie. Z jego oddziału, nikt nie uszedł bez szwanku.
+
+Po Bitwie Kości, tarcza zaginęła i niewiele wiadomo o jej poszczególnych właścicielach. Dopiero wieki później, w końcu na nowo pojawiła się na kartach historii, tym razem dzierżona przez grupę orczych rabusiów. Rozpoznali ją strażnicy, wśród innych przedmiotów przewożonych z Waterdeep do Scornubel, lecz karawana, zanim dotarła do celu, wpadła w zasadzkę zorganizowaną przez dużą grupę dobrze wyposażonych orków i pół-orków, a tarcza stała się własnością bezwzględnego pół-orka zwanego Niechybne Ostrze. Nie wiadomo, skąd wzięła się w Wieży Maga.
+
+Tarcza ta jest przedmiotem, który winno się wielce cenić, jako że może uratować życie swojemu właścicielowi podczas niejednej przygody w Krainach. Zmniejsza Klasy Pancerza o sześć i dodaje trzy punkty do wszystkich rzutów obronnych. W dodatku, nie krępuje ruchów, dzięki czemu prędkość poruszania się wzrasta o 2, a normalne pociski nie są w stanie wyrządzić jej posiadaczowi krzywdy.
+
+PARAMETRY:
+
+Specjalne:
+– Rzuty obronne: +3
+– Ochrona przed wszystkimi broniami strzeleckimi
+– Zwiększają prędkość poruszania się
+
+Klasa Pancerza: +6
+
+Wymagania:
+– Siła: 16
+
+Waga: 10~
+@650615 = ~Ten wspaniały, tworzący wraz z Tarczą Belvina parę, miecz ma długą i chwalebną historię.
+
+W Roku Postępującej Wiosny, zachodnie Krainy Środka dotknęły nagłe i drastyczne zmiany klimatyczne. Krótka pora deszczowa i nieprzyjemnie gorące lato zaowocowało powszechną suszą. Obniżył się poziom wód Jeziora Odległego Morza, a jego grząskie i bagniste brzegi bujnie obrosły trzciną. Wielka pustynia Anauroch sięgnęła dalej na południe.
+
+Ponad trzysta lat temu, wraz z piaskami pustyni, na południe maszerowały gobliny. W zimie 1089, Izac Uthor zebrał ich armię w pobliżu wioski Thandril. Jej zastępy rychło objęły dwieście tysięcy goblinów, dziesiątki tysięcy stowarzyszonych orków i koboldów i kilka tysięcy hobgoblinów, które dowodziły oddziałami swoich pobratymców. Oczywiście, nawet w sile ćwierć miliona walczących ciężko było marzyć choćby o zajęciu, a co dopiero podbiciu, całych Zachodnich Krain na północ od Pól Umarłych. W Cormyrze, Krawędzi Wzgórza, Tilverton, Soubar, Dolinie Cieni i wszystkich krainach na linii ataku prowadzono pełne napięcia rozmowy.
+
+Do Krawędzi Wzgórza wysłano wojskowe rezerwy i regularne oddziały, by dołączyły do głównych sił zbieranych przeciwko goblinom. Pochodziły z Beregostu, Wrót Baldura, Berdusk, Iriaeboru, Elturelu, Scornubel, Soubar i z wyżyn Wysokich Wrzosowisk. Ledwo przegrupowano wszystkie oddziały, znalazł się dla nich przywódca: Artur Belvin, dowódca sił z Soubar. Trzymał w dłoni swój miecz bitewny, gdy przed świtem na polach zebrały się wojska; gotowe walczyć z wrogiem na śmierć i życie. Sam Belvin zgładził ponad sześćdziesięciu z hordy goblinów, lecz wszystko nadaremnie. Z jego oddziału, nikt nie uszedł bez szwanku.
+
+Po Bitwie Kości, miecz zaginął i niewiele wiadomo o jego poszczególnych właścicielach. Dopiero wieki później, w końcu na nowo pojawił się na kartach historii, tym razem dzierżony przez grupę orczych rabusiów. Rozpoznali ją strażnicy, wśród innych przedmiotów przewożonych z Waterdeep do Scornubel, lecz karawana, zanim dotarła do celu, wpadła w zasadzkę zorganizowaną przez dużą grupę dobrze wyposażonych orków i pół-orków, a miecz stał się własnością bezwzględnego pół-orka zwanego Niechybne Ostrze. Nie wiadomo, skąd wziął się w Wieży Maga.
+
+Miecz ten jest bronią, na którą zasługują najlepsi w swym fachu, pozwala bowiem przebić się przez obrony większości innych stworzeń. Przy udanym ataku na cel, który ma 18. lub niższy poziom, ginie on na miejscu – ta cecha staje się nieoceniona w walce z potężnymi wrogami.
+
+PARAMETRY:
+
+Specjalne:
+– Każda trafiona istota o poziomie niższym niż 18 musi wykonać rzut obronny przeciw śmierci z modyfikatorem -2 albo zginie
+
+Obrażenia: 2k6 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Opóźnienie: 4
+Rodzaj biegłości: miecz półtoraręczny
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 15
+
+Waga: 6~
+@650621 = ~Typowe sztylety posiadają ostro zakończone, dwusieczne ostrza, w odróżnieniu od zwykłych noży, które są jednosieczne i nieco krótsze. Ten szczególny sztylet jest wzmocniony magią, która zapewnia mu specjalne premie do szybkości, celności i zadawanych obrażeń. Dodatkowo jako magiczny jest zdolny do zadawania ran odpornym na broń zwykłą przeciwnikom, takim jak wampiry, żywiołaki czy mumie.
+
+PARAMETRY:
+
+Obrażenia: 1k4 +3
+TraK0: +3
+Typ obrażeń: kłute
+Opóźnienie: 0
+Rodzaj biegłości: sztylet
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 3
+
+Waga: 0~
+@650625 = ~Ta delikatna harfa znajdowała się w Siedzibie Harfiarzy w Athkatli. Jej muzyka jest kojąca, a kiedy struny zostaną poruszone w odpowiedniej kolejności, instrument pozwoli bardowi natchnąć swych towarzyszy zdolnością wzmagającą ich własną samokontrolę i prywatność, a dzięki temu chroniącą ich przed niemal wszystkimi atakami na umysł: Zauroczeniem, Rozkazem, Dominacją, Strachem, Ogłupieniem, jakimkolwiek wróżeniem ze szklanej kuli i innymi metodami poznania.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Nietykalna świętość umysłu, raz dziennie na drużynę~
+@650627 = ~W Krainach znaleźć można znacznie więcej niż zwykłe przyrządy do odmierzania czasu, aczkolwiek ten na pierwszy rzut oka wydaje się być całkiem zwyczajnym, wykonanym z dwóch szklanych naczyń połączonych wąskim przesmykiem, potrafiącym odmierzać czas za pomocą piasku, który przesypuje się z jednego naczynia do drugiego. Zapoznanie się z wygrawerowaną u podstawy informacją ujawnia jednak, że ta klepsydra ma zdolność zatrzymania dla swego posiadacza na krótko czasu, pozwalając na podjęcie działania.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Zatrzymanie czasu, raz dziennie~
+@650628 = ~Tę potężną broń stworzyli płatnerze starożytnego Myth Drannor. Księżycowych ostrzy używano podczas długiego procesu wybierania władcy wyspy Evermeet. Księżycowe Ostrza same wybierają swego właściciela, a w przypadku tego miecza wybrańcem został łowca Julian Nonnel. Tylko on może używać tej broni – każda inna osoba nie zdoła jej podnieść. To Księżycowe Ostrze zapewnia ochronę przed ogniem i modyfikuje klasę pancerza posiadacza.
+
+PARAMETRY:
+
+Specjalne:
+– Dodatkowe obrażenia: +12
+– Przy każdym trafieniu zadaje maksymalne obrażenia
+
+Obrażenia: 1k12 +4
+TraK0: +4
+Typ obrażeń: sieczne
+Opóźnienie: 4
+Rodzaj biegłości: miecz oburęczny
+Typ broni: 2-ręczna
+
+Waga: 6~
+@650629 = ~Jest to morgensztern Kiela Zabójcy Legionów, pierworodnego syna Durlaga Zabójcy Trolli i Klanowego Księcia w nieszczęsnej wieży swego ojca. Kiel używał go w swej ostatniej walce, gdy biegł ostrzec swojego ojca o sobowtórniakach, które dostały się do ich siedziby. Podobno jego wściekłość w tej walce była tak wielka, że na stałe wryła się w tę broń. Osoba, która jej używa zostaje owładnięta tą wściekłością, gdy tylko zobaczy przeciwnika.
+
+Wygląda na to, że ten morgensztern został znaleziony w podziemiach Wieży Durlaga i ze względów bezpieczeństwa umieszczony w Siedzibie Harfiarzy w Athkatli. Oczywiście od tego czasu jego wartość niepomiernie wzrosła.
+
+PARAMETRY:
+
+Specjalne: 
+– Ta broń jest przeklęta i wyzwala szał berserkera.
+
+Obrażenia: 2k4 +3
+TraK0: +3
+Typ obrażeń: obuchowe
+Opóźnienie: 4
+Rodzaj biegłości: cep bojowy/morgensztern
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 10
+
+Waga: 10~
+@650631 = ~Ta zazwyczaj noszona przez Zakapturzonych Czarodziejów szata, obdarza swego posiadacza licznymi umagicznieniami, wliczając to szereg odporności. Wielu młodych Zakapturzonych Czarodziejów otrzymuje taką szatę od swoich preceptorów po zakończeniu pierwszych pięciu lat terminu. Podobnie jak w przypadku innych szat, również i ta może być noszona tylko przez parającego się magią.
+
+PARAMETRY:
+
+Specjalne:
+– Odporność na ogień, zimno, kwas, elektryczność i magię: +25%
+
+Klasa Pancerza: 3
+
+Waga: 3~
+@650634 = ~Te niezwykle potężne święte symbole wprawione w sygnety mogą otrzymać tylko skrajnie oddani wyznawcy Lathandera, Zwiastuna Świtu.
+
+PARAMETRY:
+
+Specjalne:
+– Umożliwia zapamiętanie po 2 dodatkowe zaklęcia z 5., 6. i 7. poziomu
+– Odporność na magię: +20%
+– Siła: +1
+– Mądrość: +2~
+@650640 = ~Dzięki ofierze z ogromnej sumy złota połączonej ze świętymi obrzędami ceremonii uświęcającej, Lathander dał się przekonać, by obdarzyć dodatkową mocą te i tak już potężnej mocy rękawice.
+
+PARAMETRY:
+
+Specjalne:
+– Maksymalne punkty życia: +15
+
+Właściwości ładunków:
+– Leczenie krytycznych ran, dwa razy dziennie
+
+Waga: 3~
+@650642 = ~Sztylet ten zachowuje się jak +5, kiedy używany jest przeciw likantropom.
+
+PARAMETRY:
+
+Obrażenia: 1k4 +2, +4 przeciw likantropom
+TraK0: +1
+Typ obrażeń: kłute
+Opóźnienie: 2
+Rodzaj biegłości: miecz krótki
+Typ broni: 1-ręczna
+
+Waga: 1~
+@650644 = ~Mat Savasta, jeden z najbardziej utalentowanych włamywaczy Wybrzeża Mieczy, nosił ten hełm podczas wielu ze swoich robótek. To nakrycie głowy, prosty, skórzany czepiec, podnosiło już i tak niewiarygodne umiejętności Mata. Nie było w całych Wrotach Baldura, Athkatli, Waterdeep, Luskanie, Neverwinter czy Calimporcie drzwi, których nie potrafiłby otworzyć. By uaktywnić moce hełmu, należy znać odpowiednią komendę, po której wypowiedzeniu impuls energii magicznie kształtuje się w najbardziej odpowiadający zamkowi klucz.
+
+PARAMETRY:
+
+Specjalne: 
+– Otwieranie zamków +20%
+– Wykrywanie pułapek +20%
+– Kradzież kieszonkowa +20%
+– Krycie się w cieniu +20%
+– Infrawizja~
+@650646 = ~Ten toporek jest prostym narzędziem, które może być w akcie desperacji użyte jako broń. Jego stalowe ostrze jest ostre, odpowiednie do cięcia zarówno drewna, jak i mięsa. Krótkie stylisko jest zwykle ostro zakończone zarówno u dołu, jak i u góry.
+
+PARAMETRY:
+
+Obrażenia: 1k4
+Typ obrażeń: pocisk
+Opóźnienie: 5
+Rodzaj biegłości: topór
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 4
+
+Waga: 5~
+@650648 = ~Zbroja skórzana ćwiekowana ma niewiele wspólnego ze zwykłą zbroją skórzaną. Podczas gdy zbroja skórzana jest utwardzaną skorupą, zbroja ćwiekowana jest miękka i wzmocniona setkami, nabitych w niewielkich odległościach nitów. Znajdują się one tak blisko siebie, że tworzą trudną do przebicia metalową zaporę, która świetnie powstrzymuje sieczne i kłute ataki. Miękkie skórzane podbicie służy jedynie do utrzymania nitów w miejscu.
+
+PARAMETRY:
+
+Klasa Pancerza: 3
+
+Wymagania:
+– Siła: 6
+
+Waga: 25~
+@650659 = ~Wakizashi, czyli miecz pomocniczy, jest niezwykle ważny dla samuraja. Nosi się go przez cały czas, nawet w mieszkaniu, spoczywa blisko samuraja gdy ten śpi. Wykonany z równą pieczołowitością co katana, krótszy miecz, długości 35-60 cm jest niebezpieczną bronią w rękach wyszkolonego szermierza.
+
+PARAMETRY:
+
+Obrażenia: 1k8 +3
+TraK0: +3
+Typ obrażeń: kłute
+Opóźnienie: 3
+Rodzaj biegłości: sejmitar/wakizashi/ninja-to
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 5
+
+Waga: 3~
+@650661 = ~Miecz ninja, ninja-to, jest gorszej jakości niż inne klingi z Kara-Tur, takie jak katana. Ninja-to jest krótki i ma proste ostrze, co sprawia, że jest idealnym narzędziem podstępnych ninja. Ninja-to jest też lepszy do walki w zamkniętych przestrzeniach, dając czasem ninja przewagę nad samurajami uzbrojonymi w dłuższą broń.
+
+PARAMETRY:
+
+Obrażenia: 1k8 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Opóźnienie: 4
+Rodzaj biegłości: sejmitar/wakizashi/ninja-to
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 6
+
+Waga: 5~
+@660202 = ~Kij to najprostsza i najmniej efektywna z broni drzewcowych. Może mieć długość od 1,8 do grubo ponad 2 metrów. Wykonuje się go z dębowego drewna i często obija metalem na obu końcach. Do władania nim trzeba używać obu rąk.
+
+PARAMETRY:
+
+Obrażenia: 1k6 +9
+TraK0: +3
+Typ obrażeń: obuchowe
+Opóźnienie: 2
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 5
+
+Waga: 4~
+@660204 = ~Miecz oburęczny pochodzi od miecza długiego. Płatnerze zawsze próbowali ulepszać istniejące odmiany oręża, dlatego w czasie prób nad udoskonaleniem miecza długiego wydłużono jego ostrze. To samo zrobiono z rękojeścią, gdyż do właściwego użycia tej broni były niezbędne obie ręce. Miecze oburęczne służyły zazwyczaj do atakowania rycerzy na koniach i do przełamywania formacji z pik.
+
+PARAMETRY:
+
+Obrażenia: 1k10 +1
+TraK0: +1
+Typ obrażeń: sieczne
+Opóźnienie: 9
+Rodzaj biegłości: miecz oburęczny
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 14
+
+Waga: 12~
+@660206 = ~Kolczuga jest wykonana z przeplatających się metalowych kółeczek. Zawsze nakłada się ją na kubrak z pikowanego materiału; ma to zapobiec bolesnym otarciom i złagodzić siłę ciosów. Magiczne wzmocnienie tej zbroi sprawia, że zapewnia ona dodatkową ochronę.
+
+PARAMETRY:
+
+Klasa Pancerza: 3
+
+Wymagania:
+– Siła: 8
+
+Waga: 10~
+@661012 = ~Chauntea to bóstwo o dobrym charakterze, bogini rolników i patronka ogrodników, przyciąga wielu wyznawców spośród tych, którym bliska jest ziemia. Jest ona zaciekłą przeciwniczką bogów natury niszczącej, jak Talos czy Auril.
+
+PARAMETRY:
+
+Specjalne:
+– Regeneracja punktów życia: 1/3 sekundy
+
+Właściwości ładunków:
+– Regeneracja z medalionu, raz dziennie 
+Cel regeneruje 5 pkt. życia co sekundę, przez 1 turę
+
+* Zdobywca pierwszego miejsca nagrody LpCtB '04 (Loteria przedmiototwórcza Check the Bodies) jako reprezentant grupy podobnych przedmiotów.~
+@661014 = ~Książę Kłamstw jest relatywnie nowym bogiem, posiadającym zagarnięte moce trzech dawniejszych bogów. Intrygant i konspirator, Cyric szukał zjednoczenia swojej mocy wśród wielu frakcji i rozłamów, jednak największą popularnością cieszy się pośród Czerwonych Magów z Thay.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Wielkie osłabienie, raz dziennie
+– Eksplodująca czaszka, raz dziennie
+– Symbol: śmierć, raz dziennie
+
+* Zdobywca pierwszego miejsca nagrody LpCtB '04 (Loteria przedmiototwórcza Check the Bodies) jako reprezentant grupy podobnych przedmiotów.~
+@661016 = ~Wzywany przez cierpiących i rannych, Ilmater jest nastawionym pokojowo bogiem, który zachęca innych do znoszenia bólu i obelg, dla nagrody przychodzącej do tych, którzy czekają. Jako bóg cieszy się popularnością zwłaszcza pośród miejskiej biedoty.
+
+PARAMETRY:
+
+Specjalne:
+– Maksymalne punkty życia: +25
+
+* Zdobywca pierwszego miejsca nagrody LpCtB '04 (Loteria przedmiototwórcza Check the Bodies) jako reprezentant grupy podobnych przedmiotów.~
+@661018 = ~Pani Lasu jest silnym sojusznikiem zarówno Eldatha, jak i Silvanusa. Większość z jej najbardziej zagorzałych zwolenników to łowcy, jak również takie istoty leśne, jak driady, które nie mają innych bóstw. Moce tego medalionu wygasły i symbol jest obecnie niczym więcej niż hołdem dla Pani Lasu.
+
+* Zdobywca pierwszego miejsca nagrody LpCtB '04 (Loteria przedmiototwórcza Check the Bodies) jako reprezentant grupy podobnych przedmiotów.~
+@661020 = ~Mystra, Pani Tajemnic, jest boginią magii i jednym z najpotężniejszych bytów w Krainach magii. Wyznawcy Mystry w czasie ostatniej dekady stali się bardziej natarczywi i aktywni, postępując za zmianami, które zaszły w samej bogini.
+
+PARAMETRY:
+
+Specjalne:
+– Rzuty obronne przeciw czarom: +2
+– Odporność na magię: 60%
+
+* Zdobywca pierwszego miejsca nagrody LpCtB '04 (Loteria przedmiototwórcza Check the Bodies) jako reprezentant grupy podobnych przedmiotów.
+
+** Pamiętaj, że wyłącznie dzięki naszej Pani, Matce Wszelkiej Magii, najwspanialszej bogini, Mystrze zawdzięczasz możność grania w spolszczone CtB i inne modyfikacje – Gwiazdy Mystry, Grupa Tłumaczy Modyfikacji do Sagi Baldur's Gate (znajdziesz nas na Forum Klanu Children of Bhaal)~
+@661022 = ~Tempus, znany jako Pan Bitew, jest bogiem wojowników, który przenosi swoją łaskę z jednej grupy walczących na drugą w miarę postępu działań wojennych. Nagradza dzielność i męstwo, a wielu wojowników zaprzysięga na jego imię. Ta tarcza została przyozdobiona świętym symbolem Tempusa: płonącym mieczem na krwawym polu i nagradza każdego ją noszącego różnymi przydatnymi w walce premiami.
+
+PARAMETRY:
+
+Specjalne: 
+– Klasa Pancerza przeciw broni strzeleckiej: +1
+– Odporność na obrażenia od pocisków: +50% (broń dystansowa będzie zadawać jedynie połowę obrażeń)
+– Siła: +1
+
+Klasa Pancerza: +2
+
+Wymagania:
+– Siła: 15
+
+Waga: 15
+
+* Zdobywca pierwszego miejsca nagrody LpCtB '04 (Loteria przedmiototwórcza Check the Bodies) jako reprezentant grupy podobnych przedmiotów.~
+@661024 = ~Bogini Waukeen zniknęła podczas Czasu Niepokojów i przez kilka lat jej kapłani nie otrzymywali zaklęć. Teraz posiadają je z powrotem, jednak większość z nich służy obecnie także Lliirze, a liczba wyznawców Bogini Handlu stale maleje.
+
+PARAMETRY:
+
+Specjalne:
+– Charyzma: +1
+
+Właściwości ładunków:
+– Tworzy 10 sztuk złota, raz dziennie
+
+* Zdobywca pierwszego miejsca nagrody LpCtB '04 (Loteria przedmiototwórcza Check the Bodies) jako reprezentant grupy podobnych przedmiotów.~
+@661027 = ~Armia króla Azouna ma pozornie prostą misję: bronić Cormyru. Niełatwo ją jednak wykonać. Wprowadzając w życie królewskie słowo, Cormyr utrzymuje ogromne stałe wojsko, którego liczebność w ostatniej dekadzie znacznie wzrosła. Należy do niego ponad dwanaście tysięcy Purpurowych Smoków (nazywanych tak od ich chorągwi) stacjonujących w głównych miastach i twierdzach, pięciuset wojowników jazdy biegłych we władaniu mieczem i łukiem, dowodzonych przez trzydziestu rycerzy dworu królewskiego. Większość elit zrzesza weteranów Krucjaty przeciwko Hordzie, którzy zazwyczaj są też członkami Zgromadzenia Złotej Drogi, co było nagrodą za zasługi w wojnie.
+
+Ważnym zadaniem Purpurowych Smoków jest zagwarantowanie pokoju w całym królestwie Cormyru. Oznacza to ochranianie szlaków wewnątrz kraju przed najeźdźcami, aby kupcy i rolnicy mogli bezpiecznie powracać do domów z swoim dobytkiem. Póki co, Purpurowe Smoki dobrze wykonują swoją misję. Oczywiście, nie mogą być w wielu miejscach jednocześnie, zawsze istnieje więc groźba przypadkowego ataku bandytów, ale królestwo słynie z bezpieczeństwa.
+
+Do obowiązków Purpurowych Smoków należy też zapobieganie wybuchom powstań w kraju. Dotychczas, tylko w jednym wypadku wojownicy byli zmuszeni do stłumienia rewolucji, gdy bez rozlewu krwi położyli kres buntowi Gondegala.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza przeciw broniom siecznym: +1
+
+Klasa Pancerza: +2
+
+Wymagania:
+– Siła: 12
+
+Waga: 7
+
+* Zdobywca drugiego miejsca nagrody LpCtB '04 (Loteria przedmiototwórcza Check the Bodies).~
