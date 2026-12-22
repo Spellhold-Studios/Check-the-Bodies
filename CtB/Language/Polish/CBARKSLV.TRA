@@ -1,0 +1,52 @@
+@1   = ~Będąc w tych lasach uważaj, gdzie stąpasz.~
+@2   = ~Manny jest moim uczniem, poznaje świat natury: wielkie równiny i lasy.~
+@3   = ~Tak, wybacz mi. Na przyszłość postaram się pamiętać.~
+@4   = ~Nie, Tardecie. Nie możemy narażać niewinnych na niebezpieczeństwo.~
+@5   = ~Nie jestem taki niewinny, druidzie.~ ~Nie jestem taka niewinna, druidzie.~
+@6   = ~Potrafię zadbać o siebie, dobry druidzie.~
+@7   = ~Nie musisz, druidzie. Zrobię to z własnej woli.~
+@8   = ~Manfred i ja jesteśmy prawie gotowi, Tardecie. Gdy tylko zechcesz, możemy iść.~
+@9   = ~Musisz mi wybaczyć. Jestem teraz zajęty nauczaniem młodego Manfreda mówienia. Gdybyś czegoś potrzebował, porozmawiaj z Tardethem.~ ~Musisz mi wybaczyć. Jestem teraz zajęty nauczaniem młodego Manfreda mówienia. Gdybyś czegoś potrzebowała, porozmawiaj z Tardethem.~
+@10  = ~Przepraszam. Och, tam jesteś, Sylvanusie! Czy możemy na słówko?~
+@11  = ~Miałem nadzieję, że być może podzielisz się z Mannym swoją elfią wiedzą. Właśnie omawialiśmy różnice pomiędzy naturalnym i sztucznym rozwojem, takim jak wzrost roślin zaklętych czarami Oplątania lub Wzrastania roślin. Manny zwrócił uwagę na to, że jest wiele stworzeń oraz gatunków, które nie mogą wzrastać w nienaturalny sposób. Ufam, że to prawda, choć nie do końca rozumiem zasady tym rządzące. Może ty posiadasz jakąś wiedzę na ten temat?~
+@12  = ~Jakkolwiek uważasz, Manfredzie, faktem jest, że niektórych roślin i zwierząt nie da się wyhodować inaczej, niż w naturalny sposób.~
+@13  = ~Ten las nas otacza. Poczuj jego zapach. Wczuj się w jego oddech. Pamiętaj, że on żyje.~
+@14  = ~Przyroda może się sama uleczyć, potrzebuje tylko czasu.~
+@15  = ~Ty jednak wciąż nie zważasz uwagi na moje ostrzeżenia. Spójrz, zostawiasz ślady na mokrej ziemi.~
+@16  = ~Zdarzało mi się widywać dziwne rzeczy w lasach Tethyru. Nigdy jednak nie działo się tam tyle zła naraz.~
+@17  = ~To co spotkało elfy jest dość niepokojące, szczególnie jeśli prawdziwe są plotki o wojnie na południu.~
+@18  = ~W tym lesie staraj się stąpać ostrożnie. Spójrz na owe pąki. Może i są młode, ale wyrosną na silne i zdrowe dęby, które zastąpią rosnące tu drzewa. Ale ty przecież dobrze znasz cykle natury, prawda?~
+@19  = ~No, tak. Wyglądają na zdrowiutkie młode drzewka.~
+@20  = ~Tak czy siak, tu nie chodzi o to, jak wyglądają. Pamiętaj, że nawet z niepozornej gałązki może wyrosnąć wspaniały dąb.~
+@21  = ~W tym lesie staraj się stąpać ostrożnie. Spójrz na owe pąki. Może i są młode, ale wyrosną na silne i zdrowe dęby, które zastąpią rosnące tu drzewa. Dobrze by było, gdybyś poświęcał naturze więcej uwagi.~ ~W tym lesie staraj się stąpać ostrożnie. Spójrz na owe pąki. Może i są młode, ale wyrosną na silne i zdrowe dęby, które zastąpią rosnące tu drzewa. Dobrze by było, gdybyś poświęcała naturze więcej uwagi.~
+@22  = ~Nie mam czasu, by gapić się, jak rośnie trawa.~
+@23  = ~To, że nie jestem druidem, nie znaczy, iż nie doceniam natury.~ ~To, że nie jestem druidką, nie znaczy, iż nie doceniam natury.~
+@24  = ~Wiedz, że niegdyś byłem druidem.~ ~Wiedz, że niegdyś byłam druidką.~
+@25  = ~Dajmy temu wszystkiemu czas. Inaczej nasza wspaniała kraina zostanie rozdarta przez rozrastające się miasta, gdzie mnożyć się będą tylko chwasty i szczury.~
+@26  = ~Oczywiście, że nie. Wybacz mi moje przypuszczenie.~
+@27  = ~To już jednak przepadło. Zapłaczę nad tobą, mój rozgoryczony przyjacielu.~ ~To już jednak przepadło. Zapłaczę nad tobą, moja rozgoryczona przyjaciółko.~
+@28  = ~Gdybym mógł ci w jakiś sposób pomóc, Marylin, wystarczy, że poprosisz.~
+@29  = ~Uwaga, wszyscy! Paddy znów zażartował i musimy zapamiętać, że to był tylko dowcip.~
+@30  = ~Manfredzie, uspokój się.~
+@31  = ~Nie, Manfredzie, wszyscy mamy na względzie, że jesteś członkiem Kompanii.~
+@32  = ~Nie zwracaj na nią uwagi, Manfredzie. Wystarczy ci pewność siebie i wiara w swoje umiejętności.~
+@33  = ~W rzeczy samej, Manfredzie. Od kiedy <CHARNAME> rozwiązał tutejsze kłopoty, ten zagajnik jest teraz wolny od druidzkich renegatów.~ ~W rzeczy samej, Manfredzie. Od kiedy <CHARNAME> rozwiązała tutejsze kłopoty, ten zagajnik jest teraz wolny od druidzkich renegatów.~
+@34  = ~O, nie, Lawantho. Manfred nie będzie ci towarzyszyć. Znam dobrze twe intencje i nie pozwolę, by ktoś bawił się jego kosztem.~
+@35  = ~Wybacz mi, Marylin, ale nie spodziewałem się użycia zaklęć bazujących na żywiołach. W tej chwili nic nie mogę zrobić.~
+@36  = ~Siły dobra w Faerûnie mają się teraz lepiej, od kiedy Kult Smoka został usunięty z tego lasu.~
+@37  = ~Chcę ci podziękować, w imieniu całej Kompanii, za pomoc w wyplenieniu tej gnieżdżącej się pod ziemią plagi.~
+@38  = ~Byłeś nam nieocenioną pomocą. Obawiam się, że bez ciebie nie podołalibyśmy temu. Proszę, to dla ciebie, w dowód ogromnej wdzięczności.~ ~Byłaś nam nieocenioną pomocą. Obawiam się, że bez ciebie nie podołalibyśmy temu. Proszę, to dla ciebie, w dowód ogromnej wdzięczności.~
+@39  = ~<CHARNAME>, używaj tego z dumą. Powodzenia w nowych przygodach, być może przy okazji którejś jeszcze się spotkamy.~
+@40  = ~Ruszajmy dalej, Kompanio Ośmiorga, i znajdźmy kolejne wyzwania!~
+@41  = ~Prześwietna Kompania Ośmiorga
+
+Ostatnią ze swych przygód odbyłem walcząc u boku Kompanii Ośmiorga. Próbowaliśmy zlikwidować komórkę Kultu Smoka, który urządził sobie siedzibę w opuszczonym lochu pod lasem Tethyr. Wszyscy z Kompanii – Marilyn, Paddy, elf Sylvanus, Lawantha, dwoje druidów: Manny i Arkaneus, a także Tardeth – okazali się być świetnie wyszkolonymi wojownikami i pomyślnie udało nam się pokonać Kult. Muszę przyznać, że walka u boku tak doświadczonej grupy poszukiwaczy przygód była dla mnie przyjemnością i mam nadzieję, że będę miał jeszcze okazję stanąć kiedyś u ich boku.~ ~Prześwietna Kompania Ośmiorga
+
+Ostatnią ze swych przygód odbyłam walcząc u boku Kompanii Ośmiorga. Próbowaliśmy zlikwidować komórkę Kultu Smoka, który urządził sobie siedzibę w opuszczonym lochu pod lasem Tethyr. Wszyscy z Kompanii – Marilyn, Paddy, elf Sylvanus, Lawantha, dwoje druidów: Manny i Arkaneus, a także Tardeth – okazali się być świetnie wyszkolonymi wojownikami i pomyślnie udało nam się pokonać Kult. Muszę przyznać, że walka u boku tak doświadczonej grupy poszukiwaczy przygód była dla mnie przyjemnością i mam nadzieję, że będę miała jeszcze okazję stanąć kiedyś u ich boku.~
+@42  = ~Prześwietna Kompania Ośmiorga
+
+W końcu udało mi się spotkać Kompanię Ośmiorga, o której tyle słyszałem. Ta legendarna grupa poszukiwaczy przygód z Tethyru natknęła się na twierdzę zajętą przez Kult Smoka. Zostałem poproszony o pomoc w zwalczeniu Kultu, na co przystałem. Kiedy będę gotowy na to wyzwanie, mam porozmawiać z przywódcą Kompanii, Tardethem.
+Mam nadzieję, że poszukiwanie przygód i walka u boku Kompanii Ośmiorga okaże się czymś wartym moich umiejętności.~ ~Prześwietna Kompania Ośmiorga
+
+W końcu udało mi się spotkać Kompanię Ośmiorga, o której tyle słyszałam. Ta legendarna grupa poszukiwaczy przygód z Tethyru natknęła się na twierdzę zajętą przez Kult Smoka. Zostałam poproszona o pomoc w zwalczeniu Kultu, na co przystałem. Kiedy będę gotowa na to wyzwanie, mam porozmawiać z przywódcą Kompanii, Tardethem.
+Mam nadzieję, że poszukiwanie przygód i walka u boku Kompanii Ośmiorga okaże się czymś wartym moich umiejętności.~

@@ -1,0 +1,28 @@
+@800000 = ~Check the Bodies mod do BG II, BG II EE, BGT i EET~
+@800001 = ~Check the Bodies: Biffowanie zasobów~
+@800002 = ~Musisz mieć zainstalowany komponent główny modyfikacji Check the Bodies~
+@800003 = ~Komponent nie jest przeznaczony do gry w EET i BG II EE~
+@800004 = ~Biffowanie plików...~
+@800005 = ~Check the Bodies: Harówka w Candlekeep~
+@800006 = ~Do instalacji wymagany jest komponent główny modyfikacji Check the Bodies.~
+@800007 = ~Check the Bodies: Harówka w Candlekeep mija szybko~
+@800008 = ~Do instalacji wymagany jest komponent Harówka w Candlekeep~
+@800009 = ~Check the Bodies: Inne poprawki~
+@800010 = ~Check the Bodies: Czary maga~
+
+// gui
+@20001 = ~Rejestrowanie GUI...~
+@20003 = ~ Baldur's Gate<TM> i Opowieści z Wybrzeża Mieczy<TM> lub ~
+@20004 = ~"Tortured Souls"~
+@20005 = ~%separator%"The Darkest Day"~
+@20006 = ~%separator%"Shadows over Soubar"~
+@20007 = ~ wraz z nowym(i) rozszerzeniem(ami): ~
+@20008 = ~%separator%"Neverending Journey"~
+@20009 = ~%separator%"Big Picture"~
+@20010 = ~%separator%"Check the Bodies"~
+@200101 = ~%separator%"Region of Terror"~
+@20011 = ~Rozpoczęcie rozgrywki%bgt%Cienie Amn<TM>%separator2%%ts%%tdd%%sos%%nej%%bp%%ctb%%rot%~
+
+@21008 = ~"Oryginalny interfejs BG II"~
+@21009 = ~"Interfejs modyfikacji Check the Bodies"~
+@21010 = ~Graficzny interfejs gracza (GUI)~
