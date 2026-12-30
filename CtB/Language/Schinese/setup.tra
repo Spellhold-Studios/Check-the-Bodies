@@ -1,27 +1,28 @@
 @800000 = ~检查身体~
-@800001 = ~检查身体资源biffing~
-@800002 = ~你必须安装CtB Mod~
-@800003 = ~不适用EET或BG2EE~
-@800004 = ~Biffing文件……~
+@800001 = ~检查身体资源 BIFF 打包~
+@800002 = ~你必须先安装 CtB 模组~
+@800003 = ~不适用于 EET 或 BG2EE~
+@800004 = ~正在打包 BIFF 文件……~
 @800005 = ~烛堡琐事~
-@800006 = ~此组件需要检查身体主组件~
-@800007 = ~烛堡琐事快速化（适用于CtB v2.2或更高版本）~
-@800008 = ~你必须安装了烛堡琐事v2.2（或更高版本）~
+@800006 = ~此组件需要“检查身体”主组件~
+@800007 = ~烛堡琐事快速化（适用于 CtB v2.2 或更高版本）~
+@800008 = ~你需要先安装烛堡琐事 v2.2（或更高版本）~
 @800009 = ~其他改进~
+@800010 = ~CtB 法师法术~
 
 // gui
-@20001 = ~Registering GUI...~
-@20003 = ~ Baldur's Gate<TM> and the Tales of the Sword Coast<TM> or play ~
+@20001 = ~正在注册图形用户界面……~
+@20003 = ~ 博德之门™与剑湾传奇™，或游玩~
 @20004 = ~"Tortured Souls"~
 @20005 = ~%separator%"The Darkest Day"~
 @20006 = ~%separator%"Shadows Over Soubar"~
-@20007 = ~ with the new expansion(s): ~
+@20007 = ~，并加入以下新资料片：~
 @20008 = ~%separator%"Neverending Journey"~
 @20009 = ~%separator%"Big Picture"~
-@20010 = ~%separator%"Check The Bodies"~
+@20010 = ~%separator%“检查身体”~
 @200101 = ~%separator%"Region Of Terror"~
-@20011 = ~Play%bgt%Shadows of Amn<TM>%separator2%%ts%%tdd%%sos%%nej%%bp%%ctb%%rot%~
+@20011 = ~游玩%bgt%安姆阴影™%separator2%%ts%%tdd%%sos%%nej%%bp%%ctb%%rot%~
 
-@21008 = ~"Original SoA/ToB"~
-@21009 = ~"Check The Bodies"~
-@21010 = ~Game Graphical User Interface (GUI)~
+@21008 = ~"原版 SoA/ToB"~
+@21009 = ~“检查身体”~
+@21010 = ~游戏图形用户界面（GUI）~
